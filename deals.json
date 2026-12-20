@@ -1,6 +1,6 @@
 {
- "version": "20261220120016",
- "updated_at": "2026-12-20T12:00:16+09:00",
+ "version": "20261220120511",
+ "updated_at": "2026-12-20T12:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -185,6 +185,29 @@
    "checked_at": "2026-12-20T06:18:21+09:00",
    "lowest_30d": false,
    "discount": "60%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 263,
+   "platform": "toss",
+   "category": "MZ뷰티",
+   "title": "파스쿠치 인텐시브 썬 쌩얼톤업 비비크림 50ml 2개",
+   "option": "50ml · 2개",
+   "price": 7056,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 3,528원",
+   "hearts": 4,
+   "pick": "선크림 겸 비비크림 2개 7천원대, 30일 최저가, 리뷰 3천 개",
+   "deadline_text": "12/21 00:00 마감",
+   "expires_at": "2026-12-21T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/vcNYJZWc",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-20T12:05:11+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-04-01/4aeedd2f-fecc-4070-aad6-54fef5c86901.jpeg",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
