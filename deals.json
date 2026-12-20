@@ -1,6 +1,6 @@
 {
- "version": "20261220170512",
- "updated_at": "2026-12-20T17:05:12+09:00",
+ "version": "20261220180016",
+ "updated_at": "2026-12-20T18:00:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -439,6 +439,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 264,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "풀무원 매일아침 순생나또 49.5g 30개",
+   "option": "49.5g · 30개",
+   "price": 18900,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 630원",
+   "hearts": 3,
+   "pick": "풀무원 나또 30개, 30일 최저가, 평점 4.7",
+   "deadline_text": "12/21 00:00 마감",
+   "expires_at": "2026-12-21T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/noLd3x4p",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-20T18:00:15+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/ZTYzMmEz/QU5jL3h0azBtVDQ1emsyMmNYc1dTYVBCNHllT2JnYTJXZkxZMjNHSllXV08.png",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
