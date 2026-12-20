@@ -1,6 +1,6 @@
 {
- "version": "20261220140514",
- "updated_at": "2026-12-20T14:05:14+09:00",
+ "version": "20261220150012",
+ "updated_at": "2026-12-20T15:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -300,6 +300,29 @@
    "checked_at": "2026-12-20T06:18:21+09:00",
    "lowest_30d": false,
    "discount": "44%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 265,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "벡셀 건전지 AA 20P",
+   "option": "AA · 20개입 · 1팩",
+   "price": 4456,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 223원",
+   "hearts": 4,
+   "pick": "벡셀 AA 건전지 20개 4천원대, 정가 대비 65% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-21T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/x7zSnrpf",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-20T15:00:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/Y2ZhM2Fh/QU9yc0ZwSVRNK3JJN3N3M01qTXp0c2d1eUJFbk16TVVCdXpNTTJnek13SnM.png",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": false,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
