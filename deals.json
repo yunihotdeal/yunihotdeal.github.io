@@ -1,6 +1,6 @@
 {
- "version": "20261220091013",
- "updated_at": "2026-12-20T09:10:13+09:00",
+ "version": "20261220100014",
+ "updated_at": "2026-12-20T10:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -71,6 +71,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 250,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "푸드앳홈 냉동 블루베리 실속형 1kg 2팩",
+   "option": "1kg · 2팩",
+   "price": 12790,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 640원",
+   "hearts": 4,
+   "pick": "선착순특가 냉동 블루베리 2kg, 리뷰 4천 개",
+   "deadline_text": "12/21 00:00 마감",
+   "expires_at": "2026-12-21T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/7jkCJKVw",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-20T10:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-04-28/665d6355-0bf8-462a-afb0-a8d58155e74f.jpeg",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
