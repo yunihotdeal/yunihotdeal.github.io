@@ -1,6 +1,6 @@
 {
- "version": "20261220150512",
- "updated_at": "2026-12-20T15:05:12+09:00",
+ "version": "20261220160013",
+ "updated_at": "2026-12-20T16:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -347,6 +347,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 261,
+   "platform": "toss",
+   "category": "육아",
+   "title": "베베앙 시그니처 물티슈 캡형 100매 10팩",
+   "option": "100매 · 10팩",
+   "price": 9900,
+   "shipping": "무료배송",
+   "unit_price": "1팩당 약 990원",
+   "hearts": 5,
+   "pick": "베베앙 물티슈 100매 10팩 9,900원, 30일 최저가, 리뷰 2만 개",
+   "deadline_text": "12/21 00:00 마감",
+   "expires_at": "2026-12-21T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/VCDTb1sa",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-20T16:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-06-09/3d168097-a6da-4f99-9e12-5b8d3121e04e.jpeg",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
