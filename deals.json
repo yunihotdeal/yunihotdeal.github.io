@@ -1,6 +1,6 @@
 {
- "version": "20261220130014",
- "updated_at": "2026-12-20T13:00:14+09:00",
+ "version": "20261220130513",
+ "updated_at": "2026-12-20T13:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -232,6 +232,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 271,
+   "platform": "coupang",
+   "category": "뷰티·위생",
+   "title": "센소브라이트 오리지널 시린이 브라이트닝 치약",
+   "option": "",
+   "price": 11360,
+   "shipping": "로켓배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "골드박스 센소브라이트 치약 56% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-21T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jCtZqAMC5s",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-20T13:05:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": false,
+   "discount": "56%",
+   "today_deal": false,
    "price_from": false
   }
  ]
