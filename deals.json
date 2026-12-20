@@ -1,7 +1,31 @@
 {
- "version": "20261220000002",
- "updated_at": "2026-12-20T00:00:02+09:00",
+ "version": "20261220090013",
+ "updated_at": "2026-12-20T09:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 259,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "서귀포 조생 감귤 10kg",
+   "option": "최고 15Brix · 10kg",
+   "price": 7080,
+   "shipping": "무료배송",
+   "unit_price": "1kg당 약 708원",
+   "hearts": 5,
+   "pick": "제주 감귤 10kg 7천원대, 30일 최저가, 리뷰 1만 개",
+   "deadline_text": "오늘 23:59 마감",
+   "expires_at": "2026-12-20T23:59:59+09:00",
+   "link": "https://toss.shopping/_m/NT3pNnF6",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-20T09:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-11-12/825daeff-7676-4ebe-9877-62eea3834a46.jpeg",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  }
+ ]
 }
