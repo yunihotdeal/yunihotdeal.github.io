@@ -1,6 +1,6 @@
 {
- "version": "20261220190015",
- "updated_at": "2026-12-20T19:00:15+09:00",
+ "version": "20261220190512",
+ "updated_at": "2026-12-20T19:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -508,6 +508,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 260,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "맥스 앤 맥스 전자레인지 라면 용기 1L 2개",
+   "option": "1L · 2개 · 뚜껑 포함",
+   "price": 5900,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 2,950원",
+   "hearts": 4,
+   "pick": "전자레인지 라면 용기 30일 최저가, 리뷰 1만 2천 개",
+   "deadline_text": "12/21 00:00 마감",
+   "expires_at": "2026-12-21T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/ZxjyifX7",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-20T19:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-03-06/4d9c7749-b71a-4815-9622-50747aeb997a.jpeg",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
