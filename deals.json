@@ -1,6 +1,6 @@
 {
- "version": "20261220120511",
- "updated_at": "2026-12-20T12:05:11+09:00",
+ "version": "20261220130014",
+ "updated_at": "2026-12-20T13:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -209,6 +209,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 255,
+   "platform": "toss",
+   "category": "뷰티·위생",
+   "title": "휴스톰 이오닉 플라즈마 드라이기 BLDC-SB",
+   "option": "베이지 · 1개",
+   "price": 24090,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "선착순특가 BLDC 드라이기 정가 9만9천원이 2만4천원대, 리뷰 847개",
+   "deadline_text": "12/21 00:00 마감",
+   "expires_at": "2026-12-21T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/zMPk4XH1",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-20T13:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-09-04/033b08a2-4dd0-4242-81b9-59c91d63067c.jpeg",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
