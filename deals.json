@@ -1,6 +1,6 @@
 {
- "version": "20261220200014",
- "updated_at": "2026-12-20T20:00:14+09:00",
+ "version": "20261220200513",
+ "updated_at": "2026-12-20T20:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -552,6 +552,29 @@
    "image": "https://shopping.toss.im/live/temp/2026-06-11/af2b92c8-cc42-4c15-9470-3ae51aad0627.jpeg",
    "checked_at": "2026-12-20T06:18:21+09:00",
    "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 266,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "푸디헤븐 끓여먹는 누룽지 2kg",
+   "option": "2kg · 1개",
+   "price": 5985,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 299원",
+   "hearts": 3,
+   "pick": "누룽지 2kg 5,985원, 평점 4.6, 리뷰 1천 개",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-21T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/9KKSCSEg",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-20T20:05:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/NDg0MzIw/QUxGS0NEcFhuREh6UzEzdzMwMDJRMTAwdHcweEcrZTBLd3NOd3ErMHRETWc.png",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": false,
    "discount": "",
    "today_deal": false,
    "price_from": false
