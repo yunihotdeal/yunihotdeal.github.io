@@ -1,6 +1,6 @@
 {
- "version": "20261220130513",
- "updated_at": "2026-12-20T13:05:13+09:00",
+ "version": "20261220140015",
+ "updated_at": "2026-12-20T14:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -255,6 +255,29 @@
    "lowest_30d": false,
    "discount": "56%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 248,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "고기중독 매운 돼지갈비찜 800g 2개",
+   "option": "800g · 2개",
+   "price": 14510,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 7,255원",
+   "hearts": 4,
+   "pick": "선착순특가, 리뷰 4천 개 넘는 매운 갈비찜 2팩 1만4천원대",
+   "deadline_text": "12/21 00:00 마감",
+   "expires_at": "2026-12-21T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/5s9B2Squ",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-20T14:00:15+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/N2YxODg0/TEJ0aHMyWTNEREpwODJzd3l5L0xBRHd2TE1EemM3UjY0bk5hNThxT3RZUT0.png",
+   "checked_at": "2026-12-20T06:18:21+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
