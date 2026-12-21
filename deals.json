@@ -1,6 +1,6 @@
 {
- "version": "20261221110512",
- "updated_at": "2026-12-21T11:05:12+09:00",
+ "version": "20261221120013",
+ "updated_at": "2026-12-21T12:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -163,6 +163,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 281,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "프로프룻 햇 제주 콜라비 특품 5kg",
+   "option": "5kg · 1박스",
+   "price": 8980,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 180원",
+   "hearts": 4,
+   "pick": "제주 콜라비 5kg 8,980원, 82% 선착순특가",
+   "deadline_text": "12/22 00:00 마감",
+   "expires_at": "2026-12-22T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/Fl5p6is",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-21T12:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-11-23/15e55d10-6cc7-4c6e-9c4e-b84003a59308.jpeg",
+   "checked_at": "2026-12-21T06:12:46+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
