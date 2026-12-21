@@ -1,6 +1,6 @@
 {
- "version": "20261221200015",
- "updated_at": "2026-12-21T20:00:15+09:00",
+ "version": "20261221200514",
+ "updated_at": "2026-12-21T20:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -554,6 +554,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 286,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "워시클리닉 울트라 캡슐세제 라벤더 8g 100개입",
+   "option": "8g · 100개입",
+   "price": 7400,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 74원",
+   "hearts": 5,
+   "pick": "캡슐세제 100개입 7,400원, 60% 할인에 리뷰 1.8만 개, 30일 최저가",
+   "deadline_text": "12/22 00:00 마감",
+   "expires_at": "2026-12-22T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/5giA7SC6",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-21T20:05:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/YzdlM2E3/Tlp2YXRHbGJrcTJ1MWtVclNtUzFTelNUV2EvYlc5YXRyTlJxU1RHa3FWST0.png",
+   "checked_at": "2026-12-21T06:12:46+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
