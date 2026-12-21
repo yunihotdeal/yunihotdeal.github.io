@@ -1,6 +1,6 @@
 {
- "version": "20261221130512",
- "updated_at": "2026-12-21T13:05:12+09:00",
+ "version": "20261221140015",
+ "updated_at": "2026-12-21T14:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -254,6 +254,29 @@
    "checked_at": "2026-12-21T06:12:46+09:00",
    "lowest_30d": false,
    "discount": "50%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 295,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "배부른삼촌 난각번호 1번 무항생제 유정란 60구",
+   "option": "60구 · 1개",
+   "price": 27350,
+   "shipping": "무료배송",
+   "unit_price": "1구당 약 456원",
+   "hearts": 3,
+   "pick": "무항생제 유정란 60구 27,350원, 51% 할인에 30일 최저가",
+   "deadline_text": "12/22 00:00 마감",
+   "expires_at": "2026-12-22T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/9ae0nRlz",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-21T14:00:15+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-10-02/0cb6b25a-70a3-4412-9689-f39abcb70a46.png",
+   "checked_at": "2026-12-21T06:12:46+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
