@@ -1,6 +1,6 @@
 {
- "version": "20261221140513",
- "updated_at": "2026-12-21T14:05:13+09:00",
+ "version": "20261221150015",
+ "updated_at": "2026-12-21T15:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -301,6 +301,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 283,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "이든농수산 자숙 연지홍게 8kg 1박스",
+   "option": "8kg · 1박스",
+   "price": 18430,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 230원",
+   "hearts": 3,
+   "pick": "자숙 홍게 8kg 18,430원, 59% 선착순특가",
+   "deadline_text": "12/22 00:00 마감",
+   "expires_at": "2026-12-22T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/JnpXJAS2",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-21T15:00:14+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/ZjRhYzhi/VmhaK0dzSjI1RFcwNVE2ZVEwTUpkWFV2N0xqQ1V5WDVCVzk2cHVnYjlZbz0.png",
+   "checked_at": "2026-12-21T06:12:46+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
