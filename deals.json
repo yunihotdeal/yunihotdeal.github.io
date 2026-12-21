@@ -1,6 +1,6 @@
 {
- "version": "20261221160513",
- "updated_at": "2026-12-21T16:05:13+09:00",
+ "version": "20261221170013",
+ "updated_at": "2026-12-21T17:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -393,6 +393,29 @@
    "lowest_30d": false,
    "discount": "62%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 278,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "스파클 생수 무라벨 2L 24개",
+   "option": "2L · 24개",
+   "price": 10210,
+   "shipping": "무료배송",
+   "unit_price": "1병당 약 425원",
+   "hearts": 5,
+   "pick": "스파클 생수 2L 24개 10,210원, 리뷰 9만 개 넘는 생필품 특가",
+   "deadline_text": "12/22 00:00 마감",
+   "expires_at": "2026-12-22T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/FrYyUQjz",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-21T17:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-03-18/268e4c6a-1595-43e9-9c1b-f101e5774429.jpeg",
+   "checked_at": "2026-12-21T06:12:46+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
