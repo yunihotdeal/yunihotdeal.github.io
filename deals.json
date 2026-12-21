@@ -1,6 +1,6 @@
 {
- "version": "20261221150015",
- "updated_at": "2026-12-21T15:00:15+09:00",
+ "version": "20261221150513",
+ "updated_at": "2026-12-21T15:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -324,6 +324,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 296,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "대박농수산 제주 햇 브로콜리 특품 1kg",
+   "option": "1kg · 1박스",
+   "price": 4400,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 440원",
+   "hearts": 3,
+   "pick": "제주 브로콜리 1kg 4,400원, 30일 최저가에 리뷰 2.5천 개",
+   "deadline_text": "12/22 00:00 마감",
+   "expires_at": "2026-12-22T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/LP8ysgBA",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-21T15:05:12+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/NDhkMGM1/QU9BT3MwUVJYdmFJVXZGQkJOMnpmcldWQndoNktHL01XR1BjQUx0bGVQQU8.png",
+   "checked_at": "2026-12-21T06:12:46+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
