@@ -1,6 +1,6 @@
 {
- "version": "20261221170514",
- "updated_at": "2026-12-21T17:05:14+09:00",
+ "version": "20261221180016",
+ "updated_at": "2026-12-21T18:00:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -439,6 +439,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 277,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "리벤스 로얄플러스 물티슈 캡형 70매 10팩",
+   "option": "70매 · 10팩",
+   "price": 9800,
+   "shipping": "무료배송",
+   "unit_price": "1팩당 약 980원",
+   "hearts": 5,
+   "pick": "물티슈 70매 10팩 9,800원, 리뷰 6천 개 넘는 선착순특가",
+   "deadline_text": "12/22 00:00 마감",
+   "expires_at": "2026-12-22T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/ZWjgR8Im",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-21T18:00:15+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-09-29/e8f34ed3-7acd-4ed0-89c7-10071eff0f2c.jpeg",
+   "checked_at": "2026-12-21T06:12:46+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
