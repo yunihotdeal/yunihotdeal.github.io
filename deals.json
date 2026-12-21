@@ -1,6 +1,6 @@
 {
- "version": "20261221100014",
- "updated_at": "2026-12-21T10:00:14+09:00",
+ "version": "20261221100512",
+ "updated_at": "2026-12-21T10:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -94,6 +94,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 297,
+   "platform": "toss",
+   "category": "MZ뷰티",
+   "title": "인형 메탈 롱앤스키니 마스카라 블랙 4g 2개",
+   "option": "블랙 · 4g · 2개",
+   "price": 8890,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 4,445원",
+   "hearts": 4,
+   "pick": "인형 마스카라 2개 8,890원, 50% 선착순특가에 리뷰 5천 개 넘음",
+   "deadline_text": "12/22 00:00 마감",
+   "expires_at": "2026-12-22T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/phFRGHQB",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-21T10:05:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/Y2U1YjA0/QU1teTB6aXliREprQlp2TXgzaEZ2SnZ6RHZra2ZQTW1HYk9HeWVGZ0dUK1M.png",
+   "checked_at": "2026-12-21T06:12:46+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
