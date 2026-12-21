@@ -1,7 +1,31 @@
 {
- "version": "20261221000001",
- "updated_at": "2026-12-21T00:00:01+09:00",
+ "version": "20261221090014",
+ "updated_at": "2026-12-21T09:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 291,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "상신 단짠바삭 스틱돈까스 500g",
+   "option": "500g · 1개",
+   "price": 8700,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 1,740원",
+   "hearts": 3,
+   "pick": "스틱돈까스 500g 8,700원, 42% 할인에 30일 최저가",
+   "deadline_text": "12/22 00:00 마감",
+   "expires_at": "2026-12-22T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/XZqb5n5j",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-21T09:00:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MDQ4MzRm/QU5ya25Xeks5M1U2dTlVMHFzdFdacU1OR3JMbFBNalJ4cFpOYWJCUExOREs.png",
+   "checked_at": "2026-12-21T06:12:46+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  }
+ ]
 }
