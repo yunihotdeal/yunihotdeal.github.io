@@ -1,6 +1,6 @@
 {
- "version": "20261222180018",
- "updated_at": "2026-12-22T18:00:18+09:00",
+ "version": "20261222180512",
+ "updated_at": "2026-12-22T18:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -462,6 +462,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 326,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "모노케어 3구 개별 안전커버 멀티탭 1.5m",
+   "option": "화이트 · 1.5m · 1개",
+   "price": 7800,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "토스 30일 최저가 7,800원, 리뷰 2,800개 넘는 안전커버 멀티탭",
+   "deadline_text": "12/23 00:00 마감",
+   "expires_at": "2026-12-23T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/b5GosMU3",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-22T18:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-09-22/a29f603c-119f-4792-aaf1-2c831bf7dec6.jpeg",
+   "checked_at": "2026-12-22T06:38:49+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
