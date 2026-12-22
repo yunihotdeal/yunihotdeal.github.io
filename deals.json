@@ -1,6 +1,6 @@
 {
- "version": "20261222190511",
- "updated_at": "2026-12-22T19:05:11+09:00",
+ "version": "20261222200014",
+ "updated_at": "2026-12-22T20:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -530,6 +530,29 @@
    "checked_at": "2026-12-22T06:38:49+09:00",
    "lowest_30d": false,
    "discount": "37%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 321,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "해통령 더 간편한 육수명장 4g 20개입 2개",
+   "option": "4g · 20개입 · 2개",
+   "price": 10990,
+   "shipping": "로켓프레시",
+   "unit_price": "1개 약 275원",
+   "hearts": 3,
+   "pick": "해통령 육수명장 2개가 10,990원으로 44% 할인이에요. 골드박스 특가예요.",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-23T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jFNFtkiEQC",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-22T20:00:14+09:00",
+   "image": "",
+   "checked_at": "2026-12-22T06:26:00+09:00",
+   "lowest_30d": false,
+   "discount": "44%",
    "today_deal": false,
    "price_from": false
   }
