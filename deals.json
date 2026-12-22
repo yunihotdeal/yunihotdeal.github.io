@@ -1,6 +1,6 @@
 {
- "version": "20261222120512",
- "updated_at": "2026-12-22T12:05:12+09:00",
+ "version": "20261222130013",
+ "updated_at": "2026-12-22T13:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -209,6 +209,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 323,
+   "platform": "coupang",
+   "category": "MZ뷰티",
+   "title": "에이지투웨니스 샤이닝드롭 에디션 핑크 팩트 세트",
+   "option": "12.5g · 세트",
+   "price": 31250,
+   "shipping": "로켓배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "에이지투웨니스 팩트 세트가 19,900원으로 55% 할인이에요. 골드박스 특가예요.",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-23T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jFNYTxFKNM",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-22T13:00:12+09:00",
+   "image": "",
+   "checked_at": "2026-12-22T06:26:00+09:00",
+   "lowest_30d": false,
+   "discount": "55%",
+   "today_deal": false,
    "price_from": false
   }
  ]
