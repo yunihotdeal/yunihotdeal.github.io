@@ -1,6 +1,6 @@
 {
- "version": "20261222140514",
- "updated_at": "2026-12-22T14:05:14+09:00",
+ "version": "20261222150014",
+ "updated_at": "2026-12-22T15:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -301,6 +301,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 309,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "유별난 이북식 왕만두 1kg 2봉",
+   "option": "1kg · 2봉",
+   "price": 15900,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 795원",
+   "hearts": 4,
+   "pick": "이북식 왕만두 2kg가 15,900원으로 54% 할인이에요. 100g에 795원이에요.",
+   "deadline_text": "12/23 00:00 마감",
+   "expires_at": "2026-12-23T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/BqRlo2Tx",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-22T15:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-06-22/58ae19b7-3542-4464-9218-1a922979f224.jpeg",
+   "checked_at": "2026-12-22T06:26:00+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
