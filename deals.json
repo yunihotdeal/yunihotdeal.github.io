@@ -1,6 +1,6 @@
 {
- "version": "20261222160014",
- "updated_at": "2026-12-22T16:00:14+09:00",
+ "version": "20261222160513",
+ "updated_at": "2026-12-22T16:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -370,6 +370,29 @@
    "lowest_30d": false,
    "discount": "56%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 307,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "던킨 미니 글레이즈드 15g 10개 3팩",
+   "option": "15g · 10개 · 3팩",
+   "price": 9900,
+   "shipping": "무료배송",
+   "unit_price": "1팩 약 3,300원",
+   "hearts": 5,
+   "pick": "던킨 미니 글레이즈드 3팩이 9,900원으로 65% 할인이에요. 리뷰는 8천 건이 넘어요.",
+   "deadline_text": "12/23 00:00 마감",
+   "expires_at": "2026-12-23T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/bOjWwADw",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-22T16:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-05-20/cd8c9328-da99-40ea-a335-e890e3270a29.png",
+   "checked_at": "2026-12-22T06:26:00+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
