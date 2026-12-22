@@ -1,6 +1,6 @@
 {
- "version": "20261222120014",
- "updated_at": "2026-12-22T12:00:14+09:00",
+ "version": "20261222120512",
+ "updated_at": "2026-12-22T12:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -186,6 +186,29 @@
    "lowest_30d": false,
    "discount": "31%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 312,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "천연사이다 제로 250ml 30개",
+   "option": "250ml · 30개",
+   "price": 10900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 363원",
+   "hearts": 4,
+   "pick": "천연사이다 제로 30개가 10,900원이에요. 선착순특가이고 평점은 4.8이에요.",
+   "deadline_text": "12/23 00:00 마감",
+   "expires_at": "2026-12-23T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/zsuU750D",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-22T12:05:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MDBmM2Vm/QUs0VUxjNzI2MDVuUE1abHZzRzdrbUhqdDU1eE5IbHB5NnRVRmk2N1ZKWng.png",
+   "checked_at": "2026-12-22T06:26:00+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
