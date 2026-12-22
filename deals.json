@@ -1,6 +1,6 @@
 {
- "version": "20261222170032",
- "updated_at": "2026-12-22T17:00:32+09:00",
+ "version": "20261222170513",
+ "updated_at": "2026-12-22T17:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -416,6 +416,29 @@
    "lowest_30d": false,
    "discount": "56%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 306,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "베라 무해력 4ZERO 뽑아쓰는 키친타월 18팩",
+   "option": "3겹 · 100매 · 18팩",
+   "price": 11510,
+   "shipping": "무료배송",
+   "unit_price": "1팩 약 639원",
+   "hearts": 5,
+   "pick": "키친타월 18팩이 11,510원으로 69% 할인이에요. 선착순특가이고 평점은 4.8이에요.",
+   "deadline_text": "12/23 00:00 마감",
+   "expires_at": "2026-12-23T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/xLrRq1kD",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-22T17:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-09-25/e9e711ae-fb9a-486e-8229-791863c01b79.png",
+   "checked_at": "2026-12-22T06:26:00+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
