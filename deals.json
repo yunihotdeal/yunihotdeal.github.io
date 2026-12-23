@@ -1,6 +1,6 @@
 {
- "version": "20261223180511",
- "updated_at": "2026-12-23T18:05:11+09:00",
+ "version": "20261223190014",
+ "updated_at": "2026-12-23T19:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -484,6 +484,29 @@
    "checked_at": "2026-12-23T07:13:13+09:00",
    "lowest_30d": false,
    "discount": "15%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 346,
+   "platform": "coupang",
+   "category": "취미",
+   "title": "스탠맨 21V 무선충전 해머전동드릴 공구세트",
+   "option": "1개",
+   "price": 39960,
+   "shipping": "로켓배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "무선 해머전동드릴 공구세트 49% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-24T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jHuA1W81zE",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-23T19:00:14+09:00",
+   "image": "",
+   "checked_at": "2026-12-23T06:42:20+09:00",
+   "lowest_30d": false,
+   "discount": "49%",
    "today_deal": false,
    "price_from": false
   }
