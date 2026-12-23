@@ -1,6 +1,6 @@
 {
- "version": "20261223130513",
- "updated_at": "2026-12-23T13:05:13+09:00",
+ "version": "20261223140015",
+ "updated_at": "2026-12-23T14:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -254,6 +254,29 @@
    "checked_at": "2026-12-23T07:13:13+09:00",
    "lowest_30d": false,
    "discount": "38%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 333,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "영암 황토 호박고구마 한입 3kg",
+   "option": "3kg · 1박스",
+   "price": 7660,
+   "shipping": "무료배송",
+   "unit_price": "100g당 255원",
+   "hearts": 5,
+   "pick": "호박고구마 3kg이 74% 할인인 오늘만 특가",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-24T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jHrXQnwkQm",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-23T14:00:15+09:00",
+   "image": "",
+   "checked_at": "2026-12-23T06:42:20+09:00",
+   "lowest_30d": false,
+   "discount": "74%",
    "today_deal": false,
    "price_from": false
   }
