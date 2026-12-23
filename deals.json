@@ -1,6 +1,6 @@
 {
- "version": "20261223120012",
- "updated_at": "2026-12-23T12:00:12+09:00",
+ "version": "20261223120513",
+ "updated_at": "2026-12-23T12:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -185,6 +185,29 @@
    "checked_at": "2026-12-23T06:42:20+09:00",
    "lowest_30d": false,
    "discount": "62%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 347,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "유한락스 멀티액션 레귤러 1.8L 2개",
+   "option": "1.8L · 2개",
+   "price": 9460,
+   "shipping": "로켓배송",
+   "unit_price": "1개 약 4,730원",
+   "hearts": 5,
+   "pick": "유한락스 1.8L 2개 7,900원, 38% 할인 골드박스",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-24T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jHuM9dqNpY",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-23T12:05:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-23T07:13:13+09:00",
+   "lowest_30d": false,
+   "discount": "38%",
    "today_deal": false,
    "price_from": false
   }
