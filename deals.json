@@ -1,6 +1,6 @@
 {
- "version": "20261223200014",
- "updated_at": "2026-12-23T20:00:14+09:00",
+ "version": "20261223200514",
+ "updated_at": "2026-12-23T20:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -553,6 +553,29 @@
    "checked_at": "2026-12-23T06:42:20+09:00",
    "lowest_30d": false,
    "discount": "40%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 355,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "26년 햇김 곱창돌김 특상품 200g",
+   "option": "200g · 1개",
+   "price": 19300,
+   "shipping": "",
+   "unit_price": "100g당 약 9,650원",
+   "hearts": 3,
+   "pick": "햇 곱창돌김 200g 19,300원, 35% 할인 판매자특가",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-24T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jHwPdXslb2",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-23T20:05:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-23T07:13:13+09:00",
+   "lowest_30d": false,
+   "discount": "35%",
    "today_deal": false,
    "price_from": false
   }
