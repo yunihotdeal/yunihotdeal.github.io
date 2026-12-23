@@ -1,6 +1,6 @@
 {
- "version": "20261223190014",
- "updated_at": "2026-12-23T19:00:14+09:00",
+ "version": "20261223190512",
+ "updated_at": "2026-12-23T19:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -507,6 +507,29 @@
    "checked_at": "2026-12-23T06:42:20+09:00",
    "lowest_30d": false,
    "discount": "49%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 354,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "신선한 대란 30구",
+   "option": "30구 · 1박스",
+   "price": 6990,
+   "shipping": "로켓프레시",
+   "unit_price": "1구 약 233원",
+   "hearts": 3,
+   "pick": "신선 대란 30구 6,990원, 자주 사는 로켓프레시",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-24T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jHwE9jq1rE",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-23T19:05:12+09:00",
+   "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/316d/6262fa64e13b4344cf33980399519eb5c7b2d25baac2bd9a33b7a5a7c762.jpg",
+   "checked_at": "2026-12-23T07:13:13+09:00",
+   "lowest_30d": false,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
