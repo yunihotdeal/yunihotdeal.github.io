@@ -1,6 +1,6 @@
 {
- "version": "20261223090515",
- "updated_at": "2026-12-23T09:05:15+09:00",
+ "version": "20261223091013",
+ "updated_at": "2026-12-23T09:10:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -47,6 +47,29 @@
    "checked_at": "2026-12-23T06:42:20+09:00",
    "lowest_30d": false,
    "discount": "40%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 356,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "이지드롭 핸들+전용고리+블루레몬향 변기크리너 2p",
+   "option": "핸들 · 전용고리 · 변기크리너 2p",
+   "price": 12900,
+   "shipping": "로켓배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "골드박스 30% 할인, 9천원대 변기청소 세트라 자주 쓰는 소모품이에요",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-24T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jHwZlV7DDo",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-23T09:10:12+09:00",
+   "image": "",
+   "checked_at": "2026-12-23T07:20:01+09:00",
+   "lowest_30d": false,
+   "discount": "30%",
    "today_deal": false,
    "price_from": false
   }
