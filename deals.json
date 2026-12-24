@@ -1,6 +1,6 @@
 {
- "version": "20261224100511",
- "updated_at": "2026-12-24T10:05:11+09:00",
+ "version": "20261224110014",
+ "updated_at": "2026-12-24T11:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -117,6 +117,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 360,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "고기중독 한입삼겹살 500g 4개",
+   "option": "500g · 4개 (총 2kg)",
+   "price": 16900,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 845원",
+   "hearts": 5,
+   "pick": "선착순특가 63% 할인, 한입삼겹살 500g 4개를 16,900원에",
+   "deadline_text": "12/25 00:00 마감",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/DdBkZfUc",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-24T11:00:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/Yzg3ZWVl/U2FOZHNSNXpPbHFsTk8wczl1YXg0VnJaemt5ckRwamt4WGlzVEY3QVdiST0.png",
+   "checked_at": "2026-12-24T06:20:38+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
