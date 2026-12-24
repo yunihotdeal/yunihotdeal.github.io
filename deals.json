@@ -1,7 +1,31 @@
 {
- "version": "20261224000002",
- "updated_at": "2026-12-24T00:00:02+09:00",
+ "version": "20261224090013",
+ "updated_at": "2026-12-24T09:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 361,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "팬택 파스텔 45W C to C 케이블 3개입 2m",
+   "option": "3개입 · 2m · 색상 랜덤",
+   "price": 7160,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 2,387원",
+   "hearts": 4,
+   "pick": "선착순특가 57% 할인, C to C 케이블 3개입이 7,160원",
+   "deadline_text": "12/25 00:00 마감",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/BNlmpGie",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-24T09:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-09-11/d017f477-2e2a-446a-aeb8-9c935cd7a1ca.jpeg",
+   "checked_at": "2026-12-24T06:20:38+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
+  }
+ ]
 }
