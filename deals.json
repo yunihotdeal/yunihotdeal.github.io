@@ -1,6 +1,6 @@
 {
- "version": "20261224130014",
- "updated_at": "2026-12-24T13:00:14+09:00",
+ "version": "20261224130524",
+ "updated_at": "2026-12-24T13:05:24+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -231,6 +231,29 @@
    "checked_at": "2026-12-24T06:20:38+09:00",
    "lowest_30d": false,
    "discount": "45%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 375,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "가마솥 얼큰돼지국밥 200g 5개",
+   "option": "200g · 5개",
+   "price": 21900,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 4,380원 (21,900÷5)",
+   "hearts": 4,
+   "pick": "토스 최저가보장 표시, 정가 32,900원→21,900원 무료배송. 국밥 1개당 약 4,380원",
+   "deadline_text": "12/25 00:00 마감",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/3DmFflxl",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-24T13:05:16+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-02-09/3f6c9959-63fb-4c7b-99d0-eabb678ddd5d.jpeg",
+   "checked_at": "2026-12-24T06:41:47+09:00",
+   "lowest_30d": false,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
