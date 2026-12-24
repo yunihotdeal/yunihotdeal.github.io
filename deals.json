@@ -1,6 +1,6 @@
 {
- "version": "20261224190514",
- "updated_at": "2026-12-24T19:05:14+09:00",
+ "version": "20261224200014",
+ "updated_at": "2026-12-24T20:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -530,6 +530,29 @@
    "checked_at": "2026-12-24T06:41:47+09:00",
    "lowest_30d": false,
    "discount": "21%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 373,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "[하루70박스] 15brix 고당도 제주 감귤 5kg",
+   "option": "5kg · 1박스",
+   "price": 12900,
+   "shipping": "",
+   "unit_price": "1kg당 약 2,580원",
+   "hearts": 3,
+   "pick": "오늘의 판매자특가 75% 할인, 제주 감귤 5kg 9,900원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jI7JcSE2Am",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-24T20:00:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-24T06:20:38+09:00",
+   "lowest_30d": false,
+   "discount": "75%",
    "today_deal": false,
    "price_from": false
   }
