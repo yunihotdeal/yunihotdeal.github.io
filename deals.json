@@ -1,6 +1,6 @@
 {
- "version": "20261224120011",
- "updated_at": "2026-12-24T12:00:11+09:00",
+ "version": "20261224120511",
+ "updated_at": "2026-12-24T12:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -186,6 +186,29 @@
    "lowest_30d": false,
    "discount": "60%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 359,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "꿀이구마 호박 찹쌀 약과 30g 30개",
+   "option": "30g · 30개",
+   "price": 7800,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 260원",
+   "hearts": 5,
+   "pick": "선착순특가 43% 할인, 리뷰 2만 4천 개의 약과 30개입",
+   "deadline_text": "12/25 00:00 마감",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/dpTvWNNb",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-24T12:05:11+09:00",
+   "image": "https://shopping.toss.im/live/temp/2025-12-18/0ca30fd4-88c9-4293-9819-051b311e8efe.jpeg",
+   "checked_at": "2026-12-24T06:20:38+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
