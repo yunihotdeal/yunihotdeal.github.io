@@ -1,6 +1,6 @@
 {
- "version": "20261224170512",
- "updated_at": "2026-12-24T17:05:12+09:00",
+ "version": "20261224180017",
+ "updated_at": "2026-12-24T18:00:17+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -438,6 +438,29 @@
    "checked_at": "2026-12-24T06:41:47+09:00",
    "lowest_30d": false,
    "discount": "25%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 365,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "로마나 달콤바삭 황금 고구마칩 320g 2개",
+   "option": "320g · 2개",
+   "price": 9494,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 1,483원",
+   "hearts": 4,
+   "pick": "30일 최저가, 52% 할인, 고구마칩 2개에 9,494원, 리뷰 422개",
+   "deadline_text": "12/25 00:00 마감",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/VS3gTjNl",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-24T18:00:16+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-08-10/20e248fc-5766-4547-9fc2-3bf847ab7803.jpeg",
+   "checked_at": "2026-12-24T06:20:38+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
