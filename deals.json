@@ -1,6 +1,6 @@
 {
- "version": "20261224160014",
- "updated_at": "2026-12-24T16:00:14+09:00",
+ "version": "20261224160517",
+ "updated_at": "2026-12-24T16:05:17+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -370,6 +370,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 378,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "KitKat F1 초콜릿 3p 36g 3개",
+   "option": "36g · 3개",
+   "price": 6800,
+   "shipping": "로켓배송(내일 도착)",
+   "unit_price": "1개당 약 2,267원 (6,800÷3)",
+   "hearts": 3,
+   "pick": "골드박스 44% 할인, 킷캣 3개 6,800원으로 부담 없는 간식",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jI8KZPpTs4",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-24T16:05:15+09:00",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/43977781-93dc-41b3-ba16-050ecbec39eb14082933304488015757.png",
+   "checked_at": "2026-12-24T06:41:47+09:00",
+   "lowest_30d": false,
+   "discount": "44%",
+   "today_deal": false,
    "price_from": false
   }
  ]
