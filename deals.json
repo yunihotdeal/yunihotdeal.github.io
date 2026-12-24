@@ -1,6 +1,6 @@
 {
- "version": "20261224110014",
- "updated_at": "2026-12-24T11:00:14+09:00",
+ "version": "20261224110526",
+ "updated_at": "2026-12-24T11:05:26+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -140,6 +140,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 369,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "코멧 홈 누빔 매트리스 패드 차콜그레이",
+   "option": "차콜그레이",
+   "price": 10520,
+   "shipping": "19,800원 이상 구매 시 무료배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "골드박스 59% 할인, 누빔 매트리스 패드 8,520원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jI6ToUMsNw",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-24T11:05:26+09:00",
+   "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/11214985282630-a4789478-5062-41ad-8d12-db8f81842c0e.jpg",
+   "checked_at": "2026-12-24T06:20:38+09:00",
+   "lowest_30d": false,
+   "discount": "59%",
+   "today_deal": false,
    "price_from": false
   }
  ]
