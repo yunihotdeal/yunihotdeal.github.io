@@ -1,6 +1,6 @@
 {
- "version": "20261224090511",
- "updated_at": "2026-12-24T09:05:11+09:00",
+ "version": "20261224091012",
+ "updated_at": "2026-12-24T09:10:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -48,6 +48,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 383,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "당도선별 고당도 제주 감귤 1박스",
+   "option": "1박스",
+   "price": 14900,
+   "shipping": "",
+   "unit_price": "",
+   "hearts": 5,
+   "pick": "제주 감귤 한 박스 8,900원, 할인율 71%인 오늘의 판매자특가라서 가장 싸요",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jI9GxuanK0",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-24T09:10:12+09:00",
+   "image": "",
+   "checked_at": "2026-12-24T06:49:51+09:00",
+   "lowest_30d": false,
+   "discount": "71%",
+   "today_deal": false,
    "price_from": false
   }
  ]
