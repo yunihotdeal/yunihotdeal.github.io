@@ -1,6 +1,6 @@
 {
- "version": "20261224130524",
- "updated_at": "2026-12-24T13:05:24+09:00",
+ "version": "20261224140015",
+ "updated_at": "2026-12-24T14:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -253,6 +253,29 @@
    "image": "https://shopping.toss.im/live/temp/2026-02-09/3f6c9959-63fb-4c7b-99d0-eabb678ddd5d.jpeg",
    "checked_at": "2026-12-24T06:41:47+09:00",
    "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 366,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "애슐리 눈꽃치즈 순살 안동식 찜닭 2인분 772g",
+   "option": "2인분 · 772g · 1개",
+   "price": 15900,
+   "shipping": "무료배송",
+   "unit_price": "1인분 약 7,950원",
+   "hearts": 4,
+   "pick": "최저가보장, 30일 최저가인 찜닭 2인분 15,900원",
+   "deadline_text": "12/25 00:00 마감",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/H7x8Jbio",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-24T14:00:15+09:00",
+   "image": "https://shopping.toss.im/live/temp/2025-05-22/7a351a9f-00b5-4ad2-a5cb-8529344a2d5b.jpeg",
+   "checked_at": "2026-12-24T06:20:38+09:00",
+   "lowest_30d": true,
    "discount": "",
    "today_deal": false,
    "price_from": false
