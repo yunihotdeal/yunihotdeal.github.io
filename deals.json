@@ -1,6 +1,6 @@
 {
- "version": "20261224110526",
- "updated_at": "2026-12-24T11:05:26+09:00",
+ "version": "20261224120011",
+ "updated_at": "2026-12-24T12:00:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -162,6 +162,29 @@
    "checked_at": "2026-12-24T06:20:38+09:00",
    "lowest_30d": false,
    "discount": "59%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 374,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "산지꾼 국내산 햇감자 수미 감자 3kg 중 통구이용",
+   "option": "3kg · 1개",
+   "price": 6830,
+   "shipping": "",
+   "unit_price": "1kg당 약 2,277원",
+   "hearts": 3,
+   "pick": "오늘의 판매자특가 60% 할인, 햇감자 3kg 6,900원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-25T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jI7VX1gWyW",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-24T12:00:11+09:00",
+   "image": "",
+   "checked_at": "2026-12-24T06:20:38+09:00",
+   "lowest_30d": false,
+   "discount": "60%",
    "today_deal": false,
    "price_from": false
   }
