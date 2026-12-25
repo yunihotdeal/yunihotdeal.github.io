@@ -1,6 +1,6 @@
 {
- "version": "20261225110512",
- "updated_at": "2026-12-25T11:05:12+09:00",
+ "version": "20261225120012",
+ "updated_at": "2026-12-25T12:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -162,6 +162,29 @@
    "checked_at": "2026-12-25T07:13:50+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 389,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "파워에이드 마운틴 블라스트 900ml 12개",
+   "option": "900ml · 12개",
+   "price": 12920,
+   "shipping": "로켓배송",
+   "unit_price": "1개 약 1,077원",
+   "hearts": 4,
+   "pick": "골드박스, 파워에이드 12개 36% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-26T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jKMMXrbpZc",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-25T12:00:12+09:00",
+   "image": "",
+   "checked_at": "2026-12-25T06:28:31+09:00",
+   "lowest_30d": false,
+   "discount": "36%",
    "today_deal": false,
    "price_from": false
   }
