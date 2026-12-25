@@ -1,6 +1,6 @@
 {
- "version": "20261225100512",
- "updated_at": "2026-12-25T10:05:12+09:00",
+ "version": "20261225110016",
+ "updated_at": "2026-12-25T11:00:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -116,6 +116,29 @@
    "checked_at": "2026-12-25T07:13:50+09:00",
    "lowest_30d": false,
    "discount": "11%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 387,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "ITC 헬로키티 더 넓은 핑크리본 와이드 4겹 화장지",
+   "option": "4겹",
+   "price": 15500,
+   "shipping": "무료배송",
+   "unit_price": "10m당 약 323원",
+   "hearts": 3,
+   "pick": "골드박스, 4겹 화장지 35% 할인, 자주 사는 생필품",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-26T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jKMnAF5Fsa",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-25T11:00:16+09:00",
+   "image": "",
+   "checked_at": "2026-12-25T06:28:31+09:00",
+   "lowest_30d": false,
+   "discount": "35%",
    "today_deal": false,
    "price_from": false
   }
