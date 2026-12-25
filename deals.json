@@ -1,6 +1,6 @@
 {
- "version": "20261225160512",
- "updated_at": "2026-12-25T16:05:12+09:00",
+ "version": "20261225170042",
+ "updated_at": "2026-12-25T17:00:42+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -392,6 +392,29 @@
    "checked_at": "2026-12-25T07:13:50+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 385,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "락앤락 비스프리 모듈러 직사각 밀폐용기 1.5L",
+   "option": "1.5L · 2개",
+   "price": 9900,
+   "shipping": "로켓배송",
+   "unit_price": "1개 약 4,950원",
+   "hearts": 5,
+   "pick": "골드박스, 락앤락 밀폐용기 73% 할인으로 9,900원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-26T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jKLXJtypTo",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-25T17:00:41+09:00",
+   "image": "",
+   "checked_at": "2026-12-25T06:28:31+09:00",
+   "lowest_30d": false,
+   "discount": "73%",
    "today_deal": false,
    "price_from": false
   }
