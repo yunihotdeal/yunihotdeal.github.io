@@ -1,6 +1,6 @@
 {
- "version": "20261225170513",
- "updated_at": "2026-12-25T17:05:13+09:00",
+ "version": "20261225180013",
+ "updated_at": "2026-12-25T18:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -438,6 +438,29 @@
    "checked_at": "2026-12-25T07:13:50+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 394,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "당도선별 14brix 초고당도 감귤 10kg 1박스",
+   "option": "10kg · 1박스",
+   "price": 13400,
+   "shipping": "",
+   "unit_price": "1kg당 약 1,340원",
+   "hearts": 5,
+   "pick": "감귤 10kg가 61% 할인에 12,400원으로 kg당 약 1,240원이라 단위가가 가장 싸요",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-26T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jKNEGFBB7Y",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-25T18:00:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-25T07:13:50+09:00",
+   "lowest_30d": false,
+   "discount": "61%",
    "today_deal": false,
    "price_from": false
   }
