@@ -1,6 +1,6 @@
 {
- "version": "20261225120524",
- "updated_at": "2026-12-25T12:05:24+09:00",
+ "version": "20261225130015",
+ "updated_at": "2026-12-25T13:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -208,6 +208,29 @@
    "checked_at": "2026-12-25T07:13:50+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 392,
+   "platform": "coupang",
+   "category": "취미",
+   "title": "코리아보드게임즈 아미고 할리갈리 순발력 게임",
+   "option": "1개",
+   "price": 14320,
+   "shipping": "로켓배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "골드박스, 할리갈리 34% 할인, 가족 게임으로 인기",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-26T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jKNi49F0hM",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-25T13:00:15+09:00",
+   "image": "",
+   "checked_at": "2026-12-25T06:28:31+09:00",
+   "lowest_30d": false,
+   "discount": "34%",
    "today_deal": false,
    "price_from": false
   }
