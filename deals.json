@@ -1,6 +1,6 @@
 {
- "version": "20261225200015",
- "updated_at": "2026-12-25T20:00:15+09:00",
+ "version": "20261225200514",
+ "updated_at": "2026-12-25T20:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -553,6 +553,29 @@
    "checked_at": "2026-12-25T07:13:50+09:00",
    "lowest_30d": false,
    "discount": "37%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 408,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "국내산 흙당근 1kg",
+   "option": "1kg · 1개",
+   "price": 4280,
+   "shipping": "로켓프레시",
+   "unit_price": "100g당 약 428원",
+   "hearts": 2,
+   "pick": "흙당근 1kg이 4,280원이라 단위가가 싸요",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-26T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jKQtHBV5fo",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-25T20:05:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-25T07:13:50+09:00",
+   "lowest_30d": false,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
