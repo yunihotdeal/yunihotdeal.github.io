@@ -1,6 +1,6 @@
 {
- "version": "20261225180514",
- "updated_at": "2026-12-25T18:05:14+09:00",
+ "version": "20261225190014",
+ "updated_at": "2026-12-25T19:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -484,6 +484,29 @@
    "checked_at": "2026-12-25T07:13:50+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 395,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "한라산농장 고당도 조생 감귤 5kg 중대과",
+   "option": "5kg · 1박스 · L-2L",
+   "price": 7840,
+   "shipping": "",
+   "unit_price": "1kg당 약 1,568원",
+   "hearts": 4,
+   "pick": "감귤 5kg가 7,920원이라 kg당 약 1,584원이고 38% 할인이에요",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-26T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jKN4spVXNs",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-25T19:00:14+09:00",
+   "image": "",
+   "checked_at": "2026-12-25T07:13:50+09:00",
+   "lowest_30d": false,
+   "discount": "38%",
    "today_deal": false,
    "price_from": false
   }
