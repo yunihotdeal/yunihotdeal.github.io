@@ -1,7 +1,31 @@
 {
- "version": "20261225000001",
- "updated_at": "2026-12-25T00:00:01+09:00",
+ "version": "20261225090013",
+ "updated_at": "2026-12-25T09:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 388,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "지도표성경 참돌자반 80g 4개",
+   "option": "80g · 4개",
+   "price": 14100,
+   "shipping": "무료배송",
+   "unit_price": "10g당 약 441원",
+   "hearts": 4,
+   "pick": "골드박스, 참돌자반 4개 42% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-26T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jKMBuco4Qe",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-25T09:00:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-25T06:28:31+09:00",
+   "lowest_30d": false,
+   "discount": "42%",
+   "today_deal": false,
+   "price_from": false
+  }
+ ]
 }
