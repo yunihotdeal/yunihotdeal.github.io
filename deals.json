@@ -1,6 +1,6 @@
 {
- "version": "20261226190514",
- "updated_at": "2026-12-26T19:05:14+09:00",
+ "version": "20261226200014",
+ "updated_at": "2026-12-26T20:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -530,6 +530,29 @@
    "checked_at": "2026-12-26T07:11:40+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 421,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "당도선별 고당도 제주 감귤 1박스",
+   "option": "1박스",
+   "price": 14900,
+   "shipping": "",
+   "unit_price": "",
+   "hearts": 5,
+   "pick": "제주 감귤 1박스 8,900원, 71% 할인 타임특가",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-27T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jMsZRNNZxk",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-26T20:00:13+09:00",
+   "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/be4f/d481705763e36aa4cfb96791968db1379d109b05ddd03be13daad5423cab.png",
+   "checked_at": "2026-12-26T07:11:40+09:00",
+   "lowest_30d": false,
+   "discount": "71%",
    "today_deal": false,
    "price_from": false
   }
