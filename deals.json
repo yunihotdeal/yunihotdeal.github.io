@@ -1,6 +1,6 @@
 {
- "version": "20261226200014",
- "updated_at": "2026-12-26T20:00:14+09:00",
+ "version": "20261226200516",
+ "updated_at": "2026-12-26T20:05:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -553,6 +553,29 @@
    "checked_at": "2026-12-26T07:11:40+09:00",
    "lowest_30d": false,
    "discount": "71%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 433,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "파프리카 혼합 2입(빨강+노랑) 2개입",
+   "option": "2개입 · 1개",
+   "price": 3440,
+   "shipping": "로켓프레시",
+   "unit_price": "파프리카 1개 약 1,720원",
+   "hearts": 3,
+   "pick": "파프리카 빨강·노랑 2개입이 3천원대라 부담 없는 로켓프레시 채소예요.",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-27T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jMvKeTjTtQ",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-26T20:05:16+09:00",
+   "image": "",
+   "checked_at": "2026-12-26T07:19:44+09:00",
+   "lowest_30d": false,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
