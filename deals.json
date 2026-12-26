@@ -1,6 +1,6 @@
 {
- "version": "20261226140012",
- "updated_at": "2026-12-26T14:00:12+09:00",
+ "version": "20261226140513",
+ "updated_at": "2026-12-26T14:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -277,6 +277,29 @@
    "checked_at": "2026-12-26T06:32:04+09:00",
    "lowest_30d": false,
    "discount": "42%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 427,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "국내산 깐마늘 80g",
+   "option": "80g · 1개",
+   "price": 1130,
+   "shipping": "로켓프레시",
+   "unit_price": "100g당 약 1,413원",
+   "hearts": 2,
+   "pick": "국내산 깐마늘 1,130원, 단가가 싼 필수 식재료",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-27T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jMuC98OqGG",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-26T14:05:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-26T07:11:40+09:00",
+   "lowest_30d": false,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
