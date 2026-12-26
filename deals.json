@@ -1,7 +1,31 @@
 {
- "version": "20261226000004",
- "updated_at": "2026-12-26T00:00:04+09:00",
+ "version": "20261226090013",
+ "updated_at": "2026-12-26T09:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 412,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "키루에 폴딩 수납장 리빙박스 접이식 보관함",
+   "option": "3단 기본옵션",
+   "price": 27440,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "폴딩 수납함 57% 할인, 정리용으로 인기",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-27T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jMqSzPA4E8",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-26T09:00:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-26T06:32:04+09:00",
+   "lowest_30d": false,
+   "discount": "57%",
+   "today_deal": false,
+   "price_from": false
+  }
+ ]
 }
