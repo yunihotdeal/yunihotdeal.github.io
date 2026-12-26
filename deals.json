@@ -1,6 +1,6 @@
 {
- "version": "20261226170512",
- "updated_at": "2026-12-26T17:05:12+09:00",
+ "version": "20261226180014",
+ "updated_at": "2026-12-26T18:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -438,6 +438,29 @@
    "checked_at": "2026-12-26T07:11:40+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 411,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "충성 포켓용 핫팩 대형 160g 30개",
+   "option": "160g · 30개",
+   "price": 16310,
+   "shipping": "무료배송",
+   "unit_price": "1개당 544원",
+   "hearts": 5,
+   "pick": "핫팩 30개 55% 할인, 장당 440원대",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-27T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jMqG1WhDoa",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-26T18:00:13+09:00",
+   "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/141827873471528-6123d2f2-374a-48bb-a4a7-403849a0e447.jpg",
+   "checked_at": "2026-12-26T06:32:04+09:00",
+   "lowest_30d": false,
+   "discount": "55%",
    "today_deal": false,
    "price_from": false
   }
