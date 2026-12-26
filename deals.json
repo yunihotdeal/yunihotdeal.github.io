@@ -1,6 +1,6 @@
 {
- "version": "20261226120513",
- "updated_at": "2026-12-26T12:05:13+09:00",
+ "version": "20261226130014",
+ "updated_at": "2026-12-26T13:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -208,6 +208,29 @@
    "checked_at": "2026-12-26T07:11:40+09:00",
    "lowest_30d": false,
    "discount": "16%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 418,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "스프라이트 사이다 300ml 24개",
+   "option": "300ml · 24개",
+   "price": 17850,
+   "shipping": "로켓배송",
+   "unit_price": "100ml당 248원",
+   "hearts": 4,
+   "pick": "스프라이트 24캔 38% 할인, 캔당 550원대",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-27T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jMr5PSzNds",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-26T13:00:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-26T06:32:04+09:00",
+   "lowest_30d": false,
+   "discount": "38%",
    "today_deal": false,
    "price_from": false
   }
