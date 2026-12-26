@@ -1,6 +1,6 @@
 {
- "version": "20261226110014",
- "updated_at": "2026-12-26T11:00:14+09:00",
+ "version": "20261226110512",
+ "updated_at": "2026-12-26T11:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -139,6 +139,29 @@
    "checked_at": "2026-12-26T06:32:04+09:00",
    "lowest_30d": false,
    "discount": "34%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 424,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "문경농협 당도선별 아삭사과 중과 1.3kg",
+   "option": "1.3kg · 5~6입",
+   "price": 5980,
+   "shipping": "로켓프레시",
+   "unit_price": "100g당 약 460원",
+   "hearts": 3,
+   "pick": "아삭사과 1.3kg 5,980원, 25% 할인, 부담 없는 가격",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-27T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jMtWtd58Nw",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-26T11:05:12+09:00",
+   "image": "",
+   "checked_at": "2026-12-26T07:11:40+09:00",
+   "lowest_30d": false,
+   "discount": "25%",
    "today_deal": false,
    "price_from": false
   }
