@@ -1,6 +1,6 @@
 {
- "version": "20261226100513",
- "updated_at": "2026-12-26T10:05:13+09:00",
+ "version": "20261226110014",
+ "updated_at": "2026-12-26T11:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -116,6 +116,29 @@
    "checked_at": "2026-12-26T07:11:40+09:00",
    "lowest_30d": false,
    "discount": "33%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 419,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "씨그램 레몬 무라벨 350ml 24개",
+   "option": "350ml · 24개",
+   "price": 13350,
+   "shipping": "로켓배송",
+   "unit_price": "1캔 약 556원",
+   "hearts": 3,
+   "pick": "씨그램 레몬 24개 34% 할인, 캔당 약 420원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-27T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jMse91dLGu",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-26T11:00:14+09:00",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/4b4b/f778aed46c3b77d9d1a8393227a39479289394c36277675afa9577cea01b.jpg",
+   "checked_at": "2026-12-26T06:32:04+09:00",
+   "lowest_30d": false,
+   "discount": "34%",
    "today_deal": false,
    "price_from": false
   }
