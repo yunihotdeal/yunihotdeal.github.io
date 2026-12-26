@@ -1,6 +1,6 @@
 {
- "version": "20261226160014",
- "updated_at": "2026-12-26T16:00:14+09:00",
+ "version": "20261226160513",
+ "updated_at": "2026-12-26T16:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -369,6 +369,29 @@
    "checked_at": "2026-12-26T06:32:04+09:00",
    "lowest_30d": false,
    "discount": "75%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 429,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "양상추 1개입 1봉",
+   "option": "1개입 · 1봉",
+   "price": 1980,
+   "shipping": "로켓프레시",
+   "unit_price": "",
+   "hearts": 2,
+   "pick": "양상추 1,980원, 자주 사는 싼 채소",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-27T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jMuWAiMiWW",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-26T16:05:12+09:00",
+   "image": "",
+   "checked_at": "2026-12-26T07:11:40+09:00",
+   "lowest_30d": false,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
