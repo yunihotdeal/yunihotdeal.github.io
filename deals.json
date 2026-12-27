@@ -1,6 +1,6 @@
 {
- "version": "20261227140531",
- "updated_at": "2026-12-27T14:05:31+09:00",
+ "version": "20261227150015",
+ "updated_at": "2026-12-27T15:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -301,6 +301,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 437,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "초록매실 스파클링 제로 350ml 20개",
+   "option": "350ml · 20개",
+   "price": 9800,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 490원",
+   "hearts": 5,
+   "pick": "초록매실 제로 20개 9,800원, 50% 할인에 30일 최저가, 리뷰 1만 개 넘음",
+   "deadline_text": "12/28 00:00 마감",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/1f8F910i",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T15:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2025-03-14/0d308d6d-f977-4091-befe-b0fdef7d011c.png",
+   "checked_at": "2026-12-27T06:32:51+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
