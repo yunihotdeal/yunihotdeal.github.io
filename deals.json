@@ -1,7 +1,31 @@
 {
- "version": "20261227000001",
- "updated_at": "2026-12-27T00:00:01+09:00",
+ "version": "20261227090013",
+ "updated_at": "2026-12-27T09:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 436,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "셰프애찬 청양 맵짤이 225g 2개",
+   "option": "225g · 2개",
+   "price": 9900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 4,950원",
+   "hearts": 5,
+   "pick": "청양 맵짤이 2개 9,900원, 67% 할인에 30일 최저가, 리뷰 1만 개 넘음",
+   "deadline_text": "12/28 00:00 마감",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/ZvHaz6mf",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T09:00:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-07-22/329b9ae1-1c3d-4c23-879e-0b20ef9062c4.jpeg",
+   "checked_at": "2026-12-27T06:32:51+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
+  }
+ ]
 }
