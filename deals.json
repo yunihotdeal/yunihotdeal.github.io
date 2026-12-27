@@ -1,6 +1,6 @@
 {
- "version": "20261227130015",
- "updated_at": "2026-12-27T13:00:15+09:00",
+ "version": "20261227130516",
+ "updated_at": "2026-12-27T13:05:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -231,6 +231,29 @@
    "checked_at": "2026-12-27T06:32:51+09:00",
    "lowest_30d": false,
    "discount": "70%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 452,
+   "platform": "toss",
+   "category": "뷰티·위생",
+   "title": "코리아나 로댕 쏘 맨즈 프레쉬 올인원 스킨로션 200ml",
+   "option": "200ml · 1개",
+   "price": 14800,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "토스 30일 최저가, 정가 28,000원→14,800원 오늘까지 특가",
+   "deadline_text": "오늘 23:59 마감",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "link": "https://toss.shopping/_m/BNk0ceqp",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T13:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-10-15/5bb9285d-3869-4232-915a-80acc7d0fa86.jpeg",
+   "checked_at": "2026-12-27T07:02:46+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
