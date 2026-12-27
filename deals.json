@@ -1,6 +1,6 @@
 {
- "version": "20261227120014",
- "updated_at": "2026-12-27T12:00:14+09:00",
+ "version": "20261227120512",
+ "updated_at": "2026-12-27T12:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -186,6 +186,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 451,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "플로캄 시그니처 디퓨저 선물세트 새벽숲길 519ml",
+   "option": "519ml · 2개입 · 1개",
+   "price": 16900,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 5,
+   "pick": "토스 최저가보장, 정가 38,900원→16,900원 디퓨저 2개입",
+   "deadline_text": "12/28 00:00 마감",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/DNxCfC6o",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T12:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-02-03/f4a42955-12b2-4ab5-bd37-0d76ceea0912.jpeg",
+   "checked_at": "2026-12-27T07:02:46+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
