@@ -1,6 +1,6 @@
 {
- "version": "20261227130516",
- "updated_at": "2026-12-27T13:05:16+09:00",
+ "version": "20261227140016",
+ "updated_at": "2026-12-27T14:00:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -254,6 +254,29 @@
    "checked_at": "2026-12-27T07:02:46+09:00",
    "lowest_30d": true,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 449,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "[작년판매1위] 초고당도 제주 직송 감귤 3kg",
+   "option": "3kg · 1박스",
+   "price": 7300,
+   "shipping": "무료배송",
+   "unit_price": "100g당 243원",
+   "hearts": 4,
+   "pick": "제주 감귤 3kg 7,300원, 67% 할인 오늘의 판매자특가",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jN6mHebl0K",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-27T14:00:16+09:00",
+   "image": "",
+   "checked_at": "2026-12-27T06:32:51+09:00",
+   "lowest_30d": false,
+   "discount": "67%",
    "today_deal": false,
    "price_from": false
   }
