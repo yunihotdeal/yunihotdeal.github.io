@@ -1,6 +1,6 @@
 {
- "version": "20261227160015",
- "updated_at": "2026-12-27T16:00:15+09:00",
+ "version": "20261227160516",
+ "updated_at": "2026-12-27T16:05:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -370,6 +370,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 455,
+   "platform": "toss",
+   "category": "뷰티·위생",
+   "title": "헤드앤숄더 울트라 쿨맨솔 샴푸",
+   "option": "1.8L · 1개",
+   "price": 23180,
+   "shipping": "무료배송",
+   "unit_price": "100ml당 약 1,288원",
+   "hearts": 3,
+   "pick": "토스 헤드앤숄더 1.8L 대용량 샴푸, 리뷰 101개",
+   "deadline_text": "오늘 23:59 마감",
+   "expires_at": "2026-12-27T23:59:59+09:00",
+   "link": "https://toss.shopping/_m/PckvoeBv",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T16:05:11+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-11-27/75cafde4-0134-4c36-a9a4-0ab16680574a.png",
+   "checked_at": "2026-12-27T07:02:46+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
