@@ -1,6 +1,6 @@
 {
- "version": "20261227190514",
- "updated_at": "2026-12-27T19:05:14+09:00",
+ "version": "20261227200014",
+ "updated_at": "2026-12-27T20:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -530,6 +530,29 @@
    "checked_at": "2026-12-27T07:02:46+09:00",
    "lowest_30d": false,
    "discount": "51%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 441,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "이롬 국산콩 두유 무가당 190ml 64팩",
+   "option": "190ml · 64팩",
+   "price": 24700,
+   "shipping": "무료배송",
+   "unit_price": "1팩 약 386원",
+   "hearts": 4,
+   "pick": "이롬 무가당 두유 64팩 24,700원, 63% 할인, 30일 최저가",
+   "deadline_text": "12/28 00:00 마감",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/XTPFSU7o",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T20:00:14+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MzFiOWNl/YTlhUHlSSDY4bnYwdHF4YlQyeE55VjRVV3JXdENGMnBuUWxhMWxxUnAyND0.png",
+   "checked_at": "2026-12-27T06:32:51+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
