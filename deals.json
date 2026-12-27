@@ -1,6 +1,6 @@
 {
- "version": "20261227100513",
- "updated_at": "2026-12-27T10:05:13+09:00",
+ "version": "20261227110014",
+ "updated_at": "2026-12-27T11:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -116,6 +116,29 @@
    "checked_at": "2026-12-27T06:32:51+09:00",
    "lowest_30d": true,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 447,
+   "platform": "coupang",
+   "category": "육아",
+   "title": "브라운 프리미엄 옐로우 도톰한 아기 물티슈 캡형",
+   "option": "",
+   "price": 18900,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "아기 물티슈 캡형 18,900원, 45% 할인 골드박스, 자주 사는 육아 필수품",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jN5ANMTjSC",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-27T11:00:13+09:00",
+   "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/77243145265718-5f1ea9e6-a852-4cd4-a999-dc018cdff0cd.jpg",
+   "checked_at": "2026-12-27T06:32:51+09:00",
+   "lowest_30d": false,
+   "discount": "45%",
    "today_deal": false,
    "price_from": false
   }
