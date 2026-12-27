@@ -1,6 +1,6 @@
 {
- "version": "20261227180512",
- "updated_at": "2026-12-27T18:05:12+09:00",
+ "version": "20261227190014",
+ "updated_at": "2026-12-27T19:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -485,6 +485,29 @@
    "lowest_30d": false,
    "discount": "61%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 442,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "포항 구룡포 반건조 오징어 500g 내외 10마리",
+   "option": "500g 내외 · 10마리",
+   "price": 13240,
+   "shipping": "무료배송",
+   "unit_price": "1마리 약 1,324원",
+   "hearts": 4,
+   "pick": "반건조 오징어 10마리 13,240원, 39% 할인 선착순특가, 리뷰 6천 개 넘음",
+   "deadline_text": "12/28 00:00 마감",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/PBZoXDup",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T19:00:14+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/YTYyOWI0/WWRtSEJyc0xkbWxMSnZKVHJ1UHJjVFN5cXh3OVd1dVB0TWRlbzB0UkJPdz0.png",
+   "checked_at": "2026-12-27T06:32:51+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
