@@ -1,6 +1,6 @@
 {
- "version": "20261227110014",
- "updated_at": "2026-12-27T11:00:14+09:00",
+ "version": "20261227110512",
+ "updated_at": "2026-12-27T11:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -140,6 +140,29 @@
    "lowest_30d": false,
    "discount": "45%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 438,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "페페브루노 엑스트라버진 올리브 오일 1L",
+   "option": "1L · 1개",
+   "price": 12870,
+   "shipping": "무료배송",
+   "unit_price": "100ml당 약 1,287원",
+   "hearts": 5,
+   "pick": "올리브오일 1L 12,870원, 52% 할인 선착순특가, 리뷰 8천 개 넘음",
+   "deadline_text": "12/28 00:00 마감",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/dA0Jvtfj",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T11:05:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/ZjllOWU2/QUpmRE85aG9IZVFubC9BYnlYQVA1TFR2K0p0TEVBTmt0T3ZzdTB1VlVIeTA.png",
+   "checked_at": "2026-12-27T06:32:51+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
