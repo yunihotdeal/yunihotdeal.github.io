@@ -1,6 +1,6 @@
 {
- "version": "20261227150015",
- "updated_at": "2026-12-27T15:00:15+09:00",
+ "version": "20261227150512",
+ "updated_at": "2026-12-27T15:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -324,6 +324,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 454,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "피지 모락셀라 냄새제거 액체세제 코튼향",
+   "option": "2.1L · 일반드럼겸용 · 1개",
+   "price": 18700,
+   "shipping": "무료배송",
+   "unit_price": "100ml당 약 890원",
+   "hearts": 3,
+   "pick": "토스 인기 액체세제 2.1L, 리뷰 176개",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/N1COVXpu",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T15:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-12-25/adf27cb0-0e2b-4dc0-936f-ca8499940afd.jpeg",
+   "checked_at": "2026-12-27T07:02:46+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
