@@ -1,6 +1,6 @@
 {
- "version": "20261227120512",
- "updated_at": "2026-12-27T12:05:12+09:00",
+ "version": "20261227130015",
+ "updated_at": "2026-12-27T13:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -208,6 +208,29 @@
    "checked_at": "2026-12-27T07:02:46+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 450,
+   "platform": "coupang",
+   "category": "뷰티·위생",
+   "title": "하라즈 아르간 오일 헤어 세럼 100ml 2개",
+   "option": "100ml · 2개",
+   "price": 11800,
+   "shipping": "로켓배송",
+   "unit_price": "10ml당 590원",
+   "hearts": 4,
+   "pick": "아르간 헤어 세럼 2개 9,910원, 70% 할인 골드박스",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jN6zCqwzVQ",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-27T13:00:15+09:00",
+   "image": "",
+   "checked_at": "2026-12-27T06:32:51+09:00",
+   "lowest_30d": false,
+   "discount": "70%",
    "today_deal": false,
    "price_from": false
   }
