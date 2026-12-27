@@ -1,6 +1,6 @@
 {
- "version": "20261227150512",
- "updated_at": "2026-12-27T15:05:12+09:00",
+ "version": "20261227160015",
+ "updated_at": "2026-12-27T16:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -347,6 +347,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 439,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "할리스 블랙아리아 아메리카노 550ml 12개",
+   "option": "550ml · 12개",
+   "price": 11900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 992원",
+   "hearts": 5,
+   "pick": "할리스 아메리카노 12개 11,900원, 69% 할인 선착순특가",
+   "deadline_text": "12/28 00:00 마감",
+   "expires_at": "2026-12-28T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/jpEvJhBl",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T16:00:15+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/NTQ2MThi/RXBuNDAybHMxaHpUUEs5TXhQTmE0NC9FK0R4cm0zcFRsYVNIc1pwY2FlWT0.png",
+   "checked_at": "2026-12-27T06:32:51+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
