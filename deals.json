@@ -1,6 +1,6 @@
 {
- "version": "20261227140016",
- "updated_at": "2026-12-27T14:00:16+09:00",
+ "version": "20261227140531",
+ "updated_at": "2026-12-27T14:05:31+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -277,6 +277,29 @@
    "checked_at": "2026-12-27T06:32:51+09:00",
    "lowest_30d": false,
    "discount": "67%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 453,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "국내산 제주 구좌 흙당근 햇당근 중 쥬스용",
+   "option": "2kg · 1박스",
+   "price": 16750,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 838원",
+   "hearts": 4,
+   "pick": "토스 30일 최저가, 제주 흙당근 2kg 리뷰 243개",
+   "deadline_text": "오늘 23:59 마감",
+   "expires_at": "2026-12-27T23:59:00+09:00",
+   "link": "https://toss.shopping/_m/hsjlX3Yr",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-27T14:05:30+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/ZGNiN2E3/QUxidFMwWWhSdkZaYU41c1NUemduckpsQ3pHbkhuT1BNOFdEeHRERFduUEQ.png",
+   "checked_at": "2026-12-27T07:02:46+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
