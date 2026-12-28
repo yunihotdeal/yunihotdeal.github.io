@@ -1,6 +1,6 @@
 {
- "version": "20261228150513",
- "updated_at": "2026-12-28T15:05:13+09:00",
+ "version": "20261228160011",
+ "updated_at": "2026-12-28T16:00:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -346,6 +346,29 @@
    "checked_at": "2026-12-28T06:45:47+09:00",
    "lowest_30d": false,
    "discount": "15%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 469,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "트리오 항균 주방세제 4.2kg 4개세트",
+   "option": "4.2kg · 4개세트",
+   "price": 19900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 4,975원",
+   "hearts": 4,
+   "pick": "트리오 주방세제 4.2kg 4개 세트 19,900원, 30일 최저가에 무료배송",
+   "deadline_text": "12/29 00:00 마감",
+   "expires_at": "2026-12-29T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/ZOdpPS5i",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-28T16:00:11+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-02-10/bc882dc6-3ad6-4144-ba5e-d3f166ac8384.png",
+   "checked_at": "2026-12-28T06:19:03+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
