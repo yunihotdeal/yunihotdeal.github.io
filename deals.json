@@ -1,6 +1,6 @@
 {
- "version": "20261228090514",
- "updated_at": "2026-12-28T09:05:14+09:00",
+ "version": "20261228091014",
+ "updated_at": "2026-12-28T09:10:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -47,6 +47,29 @@
    "checked_at": "2026-12-28T06:19:03+09:00",
    "lowest_30d": false,
    "discount": "41%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 485,
+   "platform": "coupang",
+   "category": "뷰티·위생",
+   "title": "쏘픽 일회용 마스크 대형 블랙 50매입 3개",
+   "option": "대형 · 블랙 · 50매입 3개(150매)",
+   "price": 14010,
+   "shipping": "로켓배송(내일 도착)",
+   "unit_price": "1장 약 93원",
+   "hearts": 5,
+   "pick": "일회용 마스크 50매×3개(150매)가 7,000원, 64% 할인 골드박스 특가. 장당 약 47원이라 자주 사는 소모품 중 가장 쌈",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-29T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jPNwQI8QMK",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-28T09:10:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-28T06:51:24+09:00",
+   "lowest_30d": false,
+   "discount": "64%",
    "today_deal": false,
    "price_from": false
   }
