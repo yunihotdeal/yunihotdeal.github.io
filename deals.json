@@ -1,6 +1,6 @@
 {
- "version": "20261228121012",
- "updated_at": "2026-12-28T12:10:12+09:00",
+ "version": "20261228130014",
+ "updated_at": "2026-12-28T13:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -209,6 +209,29 @@
    "lowest_30d": false,
    "discount": "49%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 465,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "쟌슨빌 더진한 부대찌개 500g 3개",
+   "option": "500g · 3개",
+   "price": 12530,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 4,177원",
+   "hearts": 4,
+   "pick": "선착순특가 부대찌개 3개 12,530원, 무료배송",
+   "deadline_text": "12/29 00:00 마감",
+   "expires_at": "2026-12-29T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/R5uwr0Bf",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-28T13:00:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/YTllMTcz/WkdsdGlkcG5rbGpHK3BqeGxJYkd6SXd5MmtnY1RteEJlTU9Eak9QTHpqdz0.png",
+   "checked_at": "2026-12-28T06:19:03+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
