@@ -1,6 +1,6 @@
 {
- "version": "20261228180514",
- "updated_at": "2026-12-28T18:05:14+09:00",
+ "version": "20261228190014",
+ "updated_at": "2026-12-28T19:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -484,6 +484,29 @@
    "checked_at": "2026-12-28T06:45:47+09:00",
    "lowest_30d": false,
    "discount": "22%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 468,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "소르미 구워먹는 치즈 200g x 3팩 60개입",
+   "option": "200g · 3팩 (60개입)",
+   "price": 18630,
+   "shipping": "무료배송",
+   "unit_price": "10g당 약 311원",
+   "hearts": 3,
+   "pick": "구워먹는 치즈 60개입 17,590원, 골드박스 37% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-29T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jPKBHNNDlk",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-28T19:00:14+09:00",
+   "image": "",
+   "checked_at": "2026-12-28T06:19:03+09:00",
+   "lowest_30d": false,
+   "discount": "37%",
    "today_deal": false,
    "price_from": false
   }
