@@ -1,6 +1,6 @@
 {
- "version": "20261228130511",
- "updated_at": "2026-12-28T13:05:11+09:00",
+ "version": "20261228140015",
+ "updated_at": "2026-12-28T14:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -255,6 +255,29 @@
    "lowest_30d": false,
    "discount": "37%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 461,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "배스킨라빈스 베리베리 스트로베리 우유 190ml 24개",
+   "option": "190ml · 24개",
+   "price": 9900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 413원",
+   "hearts": 5,
+   "pick": "선착순특가 9,900원, 정가 24,000원 대비 58% 할인에 리뷰 6천 개 이상",
+   "deadline_text": "12/29 00:00 마감",
+   "expires_at": "2026-12-29T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/59qk49ib",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-28T14:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-10-20/75373638-25e8-49a0-aa3f-298f2943b040.png",
+   "checked_at": "2026-12-28T06:19:03+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
