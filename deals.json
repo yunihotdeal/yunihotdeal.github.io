@@ -1,6 +1,6 @@
 {
- "version": "20261229091014",
- "updated_at": "2026-12-29T09:10:14+09:00",
+ "version": "20261229100012",
+ "updated_at": "2026-12-29T10:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -70,6 +70,29 @@
    "checked_at": "2026-12-29T07:28:29+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 491,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "완전두유 검은콩 검은참깨 고칼슘 190ml 60개",
+   "option": "190ml · 60개",
+   "price": 18880,
+   "shipping": "로켓배송",
+   "unit_price": "1팩 약 315원",
+   "hearts": 4,
+   "pick": "완전두유 60개 50% 할인, 골드박스",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-30T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jRp5i9ZLki",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-29T10:00:12+09:00",
+   "image": "",
+   "checked_at": "2026-12-29T06:44:34+09:00",
+   "lowest_30d": false,
+   "discount": "50%",
    "today_deal": false,
    "price_from": false
   }
