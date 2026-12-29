@@ -1,6 +1,6 @@
 {
- "version": "20261229190512",
- "updated_at": "2026-12-29T19:05:12+09:00",
+ "version": "20261229200020",
+ "updated_at": "2026-12-29T20:00:20+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -530,6 +530,29 @@
    "checked_at": "2026-12-29T07:28:29+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 498,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "두발로 남성용 프리미엄 무지 중목 양말 10켤레",
+   "option": "10켤레",
+   "price": 12900,
+   "shipping": "로켓배송",
+   "unit_price": "1켤레 약 1,290원",
+   "hearts": 4,
+   "pick": "양말 10켤레 1만원대, 47% 할인 골드박스 특가",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-30T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jRsVzQZSto",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-29T20:00:20+09:00",
+   "image": "",
+   "checked_at": "2026-12-29T07:28:29+09:00",
+   "lowest_30d": false,
+   "discount": "47%",
    "today_deal": false,
    "price_from": false
   }
