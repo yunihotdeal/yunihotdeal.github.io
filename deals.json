@@ -1,6 +1,6 @@
 {
- "version": "20261229121011",
- "updated_at": "2026-12-29T12:10:11+09:00",
+ "version": "20261229130014",
+ "updated_at": "2026-12-29T13:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -209,6 +209,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 487,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 4L 3개",
+   "option": "4L · 3개",
+   "price": 46870,
+   "shipping": "무료배송",
+   "unit_price": "100ml당 약 391원",
+   "hearts": 5,
+   "pick": "스너글 섬유유연제 55% 할인, 골드박스 오늘만 특가",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-30T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jRpbGLZtnw",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-29T13:00:14+09:00",
+   "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/0033/a0f58907f610fd54cfd293ece2db859ba6391a3702944607f8900943c77f.jpg",
+   "checked_at": "2026-12-29T06:44:34+09:00",
+   "lowest_30d": false,
+   "discount": "55%",
+   "today_deal": false,
    "price_from": false
   }
  ]
