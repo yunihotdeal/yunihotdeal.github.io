@@ -1,6 +1,6 @@
 {
- "version": "20261229140512",
- "updated_at": "2026-12-29T14:05:12+09:00",
+ "version": "20261229150016",
+ "updated_at": "2026-12-29T15:00:16+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -300,6 +300,29 @@
    "checked_at": "2026-12-29T07:28:29+09:00",
    "lowest_30d": false,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 488,
+   "platform": "coupang",
+   "category": "뷰티·위생",
+   "title": "오랄비 고탄력 초미세모 그린티 칫솔 6개입 2개",
+   "option": "6개입 · 2팩 (총 12개)",
+   "price": 9900,
+   "shipping": "로켓배송",
+   "unit_price": "",
+   "hearts": 5,
+   "pick": "오랄비 칫솔 12개 9,900원, 62% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-30T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jRpwXILNgy",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-29T15:00:15+09:00",
+   "image": "",
+   "checked_at": "2026-12-29T06:44:34+09:00",
+   "lowest_30d": false,
+   "discount": "62%",
    "today_deal": false,
    "price_from": false
   }
