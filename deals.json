@@ -1,6 +1,6 @@
 {
- "version": "20261229130014",
- "updated_at": "2026-12-29T13:00:14+09:00",
+ "version": "20261229130514",
+ "updated_at": "2026-12-29T13:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -231,6 +231,29 @@
    "checked_at": "2026-12-29T06:44:34+09:00",
    "lowest_30d": false,
    "discount": "55%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 503,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "친환경 국내산 팽이버섯 300g",
+   "option": "150g x 2개입",
+   "price": 1080,
+   "shipping": "로켓프레시",
+   "unit_price": "100g당 360원",
+   "hearts": 3,
+   "pick": "팽이버섯 300g 1,080원, 초저가 신선식품",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-30T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jRtQzRd4JU",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-29T13:05:14+09:00",
+   "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1053590534676745-37ef4d09-b0ed-490c-a9f7-47031b6159a5.jpg",
+   "checked_at": "2026-12-29T07:28:29+09:00",
+   "lowest_30d": false,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
