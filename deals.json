@@ -1,6 +1,6 @@
 {
- "version": "20261229170013",
- "updated_at": "2026-12-29T17:00:13+09:00",
+ "version": "20261229170513",
+ "updated_at": "2026-12-29T17:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -415,6 +415,29 @@
    "checked_at": "2026-12-29T07:28:29+09:00",
    "lowest_30d": false,
    "discount": "60%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 507,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "국내산 양파(소) 1kg",
+   "option": "1kg · 1개",
+   "price": 2380,
+   "shipping": "로켓프레시",
+   "unit_price": "100g당 238원",
+   "hearts": 3,
+   "pick": "양파 1kg 2,450원, 자주 사는 기본 채소",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-30T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jRusMbY2h2",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-29T17:05:13+09:00",
+   "image": "",
+   "checked_at": "2026-12-29T07:28:29+09:00",
+   "lowest_30d": false,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
