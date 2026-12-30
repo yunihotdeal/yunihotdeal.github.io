@@ -1,6 +1,6 @@
 {
- "version": "20261230170512",
- "updated_at": "2026-12-30T17:05:12+09:00",
+ "version": "20261230180015",
+ "updated_at": "2026-12-30T18:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -439,6 +439,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 524,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "우드상판 철제 이동식 카트 3단 화이트",
+   "option": "3단 · 화이트 · 1개",
+   "price": 13080,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "3단 이동식 카트 13,080원, 정가 대비 58% 할인에 30일 최저가",
+   "deadline_text": "12/31 00:00 마감",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/pK2asou5",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-30T18:00:15+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-09-29/937de1de-65f7-421a-b422-8abe5dfd5bcc.png",
+   "checked_at": "2026-12-30T06:33:20+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
