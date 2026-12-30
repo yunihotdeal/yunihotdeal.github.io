@@ -1,6 +1,6 @@
 {
- "version": "20261230190014",
- "updated_at": "2026-12-30T19:00:14+09:00",
+ "version": "20261230190513",
+ "updated_at": "2026-12-30T19:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -508,6 +508,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 538,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "프로프룻 흑대추 방울토마토 특품 1kg",
+   "option": "1kg · 1박스",
+   "price": 12900,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 1,290원",
+   "hearts": 5,
+   "pick": "방울토마토 1kg 12,900원(정가 49,900원), 30일 최저가이고 '이 가격 오늘까지' 표시",
+   "deadline_text": "오늘 23:59 마감",
+   "expires_at": "2026-12-30T23:59:59+09:00",
+   "link": "https://toss.shopping/_m/FJwgS7Zx",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-30T19:05:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-11-25/d0933122-bd6e-46bb-805e-350efd755bd9.png",
+   "checked_at": "2026-12-30T08:47:02+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
