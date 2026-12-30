@@ -1,6 +1,6 @@
 {
- "version": "20261230090012",
- "updated_at": "2026-12-30T09:00:12+09:00",
+ "version": "20261230090513",
+ "updated_at": "2026-12-30T09:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -25,6 +25,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 519,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "연세우유 소화가 잘되는 우유 고칼슘 180ml 32팩",
+   "option": "180ml · 32팩",
+   "price": 17400,
+   "shipping": "무료배송",
+   "unit_price": "1팩 약 544원",
+   "hearts": 4,
+   "pick": "연세우유 32팩 17,400원, 정가 대비 56% 할인에 30일 최저가",
+   "deadline_text": "12/31 00:00 마감",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/3M5f4Xsu",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-30T09:05:13+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-04-10/a56ae981-9e76-4fbc-82cf-b075eacc81be.jpeg",
+   "checked_at": "2026-12-30T06:33:20+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
