@@ -1,6 +1,6 @@
 {
- "version": "20261230160516",
- "updated_at": "2026-12-30T16:05:16+09:00",
+ "version": "20261230170014",
+ "updated_at": "2026-12-30T17:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -392,6 +392,29 @@
    "checked_at": "2026-12-30T07:00:59+09:00",
    "lowest_30d": false,
    "discount": "56%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 525,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "알텐바흐 인덕션 헥사 통5중 스텐 프라이팬 22cm",
+   "option": "22cm · 1개",
+   "price": 38000,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "알텐바흐 5중 스텐 프라이팬 29,890원, 52% 할인한 골드박스 특가",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jS4htoRmh2",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-30T17:00:13+09:00",
+   "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/7be5/8b6eee1da3a3375199bfda97eb139d177d505c806e1ea1d1414cc7fe2d5b.jpg",
+   "checked_at": "2026-12-30T06:33:20+09:00",
+   "lowest_30d": false,
+   "discount": "52%",
    "today_deal": false,
    "price_from": false
   }
