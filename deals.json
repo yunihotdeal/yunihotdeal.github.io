@@ -1,6 +1,6 @@
 {
- "version": "20261230121013",
- "updated_at": "2026-12-30T12:10:13+09:00",
+ "version": "20261230130013",
+ "updated_at": "2026-12-30T13:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -209,6 +209,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 517,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "스파클 생수 무라벨 500ml 40병",
+   "option": "500ml · 40병",
+   "price": 5900,
+   "shipping": "무료배송",
+   "unit_price": "1병 약 148원",
+   "hearts": 5,
+   "pick": "무라벨 생수 40병 5,900원, 정가 대비 50% 할인에 리뷰 2만 건 이상",
+   "deadline_text": "12/31 00:00 마감",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/BShvO1va",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-30T13:00:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-03-09/1ca62748-4d8c-4131-a992-6f968acf7829.jpeg",
+   "checked_at": "2026-12-30T06:33:20+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
