@@ -1,6 +1,6 @@
 {
- "version": "20261230180514",
- "updated_at": "2026-12-30T18:05:14+09:00",
+ "version": "20261230190014",
+ "updated_at": "2026-12-30T19:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -485,6 +485,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 516,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "뼈없는 갈비탕의 정석 500g 10팩",
+   "option": "500g · 10팩",
+   "price": 27900,
+   "shipping": "무료배송",
+   "unit_price": "1팩 약 2,790원",
+   "hearts": 5,
+   "pick": "갈비탕 10팩 27,900원, 정가 대비 50% 할인에 최저가보장 표시가 붙은 선착순특가",
+   "deadline_text": "12/31 00:00 마감",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/bYG3QEtb",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-30T19:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-12-07/37e28758-ee6b-4bfd-8e26-7244b2ca02f4.jpeg",
+   "checked_at": "2026-12-30T06:33:20+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
