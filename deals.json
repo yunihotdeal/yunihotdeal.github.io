@@ -1,6 +1,6 @@
 {
- "version": "20261230120511",
- "updated_at": "2026-12-30T12:05:11+09:00",
+ "version": "20261230121013",
+ "updated_at": "2026-12-30T12:10:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -185,6 +185,29 @@
    "checked_at": "2026-12-30T06:51:35+09:00",
    "lowest_30d": false,
    "discount": "64%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 542,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "제너럴밀스 시나몬 토스트 크런치 702g 2개",
+   "option": "702g · 2개",
+   "price": 12500,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 6,250원",
+   "hearts": 4,
+   "pick": "토스 최저가 표시, 정가 2만원에서 37% 할인한 12,500원. 702g짜리 2개, 무료배송에 평점 4.8.",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/5hp4leY2",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-30T12:10:12+09:00",
+   "image": "https://shopping.toss.im/c02/live/product/736014497/c029998b-560c-4758-be10-e7ba9a54661d.jpg",
+   "checked_at": "2026-12-30T11:17:03+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
