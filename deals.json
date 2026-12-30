@@ -1,6 +1,6 @@
 {
- "version": "20261230180015",
- "updated_at": "2026-12-30T18:00:15+09:00",
+ "version": "20261230180514",
+ "updated_at": "2026-12-30T18:05:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -462,6 +462,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 537,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "페이장브레통 포션버터 가염 10g 20입",
+   "option": "10g · 20입 · 1개",
+   "price": 9400,
+   "shipping": "무료배송",
+   "unit_price": "1개당 약 470원",
+   "hearts": 5,
+   "pick": "포션버터 20입 9,400원, 리뷰 2,678개에 별점 5.0이라 자주 사 먹는 식품",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/1Lci6GJw",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-30T18:05:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-11-03/4901ee80-a580-437c-af98-c39465914e4e.jpeg",
+   "checked_at": "2026-12-30T08:47:02+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
