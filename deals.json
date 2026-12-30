@@ -1,6 +1,6 @@
 {
- "version": "20261230120013",
- "updated_at": "2026-12-30T12:00:13+09:00",
+ "version": "20261230120511",
+ "updated_at": "2026-12-30T12:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -163,6 +163,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 531,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "호밍사이 남성 중목 면양말 10켤레 세트",
+   "option": "10켤레 세트",
+   "price": 9890,
+   "shipping": "무료배송",
+   "unit_price": "1켤레 약 989원",
+   "hearts": 4,
+   "pick": "남성 면양말 10켤레 9,890원, 64% 특가",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jS68LjAiB2",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-30T12:05:11+09:00",
+   "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/vendor_inventory/d4ff/9d68aeee770fd013f764219cf150b0b4f43c3754ca8478bf5d6a00da588f.jpg",
+   "checked_at": "2026-12-30T06:51:35+09:00",
+   "lowest_30d": false,
+   "discount": "64%",
+   "today_deal": false,
    "price_from": false
   }
  ]
