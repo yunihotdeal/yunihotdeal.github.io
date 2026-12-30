@@ -1,6 +1,6 @@
 {
- "version": "20261230110513",
- "updated_at": "2026-12-30T11:05:13+09:00",
+ "version": "20261230120013",
+ "updated_at": "2026-12-30T12:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -140,6 +140,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 518,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "계혁명 염지통닭 600g 4마리",
+   "option": "600g · 4마리",
+   "price": 14900,
+   "shipping": "무료배송",
+   "unit_price": "1마리 약 3,725원",
+   "hearts": 5,
+   "pick": "염지통닭 4마리 14,900원, 정가 대비 51% 할인에 30일 최저가",
+   "deadline_text": "12/31 00:00 마감",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/NIYJRvdt",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-30T12:00:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/NTk4ZjMw/VGgvK2F5eFAzaEdMVnM5QU4xNWNiamViak9Dbk1CMkJCK3h3UWZRQzhEOD0.png",
+   "checked_at": "2026-12-30T06:33:20+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
