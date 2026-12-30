@@ -1,6 +1,6 @@
 {
- "version": "20261230170014",
- "updated_at": "2026-12-30T17:00:14+09:00",
+ "version": "20261230170512",
+ "updated_at": "2026-12-30T17:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -415,6 +415,29 @@
    "checked_at": "2026-12-30T06:33:20+09:00",
    "lowest_30d": false,
    "discount": "52%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 536,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "한일의료기 눈꽃사슴 전기 방석 135x50cm",
+   "option": "135x50cm · 1개",
+   "price": 17990,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 5,
+   "pick": "선착순특가 17,990원(정가 42,900원 58% 할인), 30일 최저가에 무료배송",
+   "deadline_text": "12/31 00:00 마감",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/3ZOQ9Oeu",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-30T17:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-09-01/2f34fa7b-34ec-4cc2-98fb-3b9d6de15a11.png",
+   "checked_at": "2026-12-30T08:47:02+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
