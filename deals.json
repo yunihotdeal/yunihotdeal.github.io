@@ -1,6 +1,6 @@
 {
- "version": "20261230140512",
- "updated_at": "2026-12-30T14:05:12+09:00",
+ "version": "20261230150013",
+ "updated_at": "2026-12-30T15:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -300,6 +300,29 @@
    "checked_at": "2026-12-30T07:00:59+09:00",
    "lowest_30d": false,
    "discount": "71%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 527,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "코카콜라 환타 오렌지 300ml 24개",
+   "option": "300ml · 24개",
+   "price": 17460,
+   "shipping": "로켓배송 (19,800원 이상 무료)",
+   "unit_price": "1캔 약 728원",
+   "hearts": 3,
+   "pick": "환타 오렌지 24개 13,440원, 41% 할인한 골드박스 특가",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jS4zSb0elw",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-30T15:00:13+09:00",
+   "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/224415856329632-293e81e9-95fe-4cbc-96e3-a7f3deb8d994.jpg",
+   "checked_at": "2026-12-30T06:33:20+09:00",
+   "lowest_30d": false,
+   "discount": "41%",
    "today_deal": false,
    "price_from": false
   }
