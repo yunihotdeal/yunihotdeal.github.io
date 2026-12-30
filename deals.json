@@ -1,7 +1,31 @@
 {
- "version": "20261230000002",
- "updated_at": "2026-12-30T00:00:02+09:00",
+ "version": "20261230090012",
+ "updated_at": "2026-12-30T09:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 523,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "모나리자 보타닉포레 미용티슈 300매 6입",
+   "option": "300매 · 6입 · 1팩",
+   "price": 13701,
+   "shipping": "무료배송",
+   "unit_price": "1입 약 2,284원",
+   "hearts": 4,
+   "pick": "미용티슈 6입 13,701원, 정가 23,900원에서 내린 30일 최저가",
+   "deadline_text": "12/31 00:00 마감",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/rIM0hXF1",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-30T09:00:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/ZDc3YzRj/QU1QdTBjNW5jSm96dkhsanh0dTN2WGd1MzNVd2V3ZkxqNFQ4Q2pkMUlIVm8.png",
+   "checked_at": "2026-12-30T06:33:20+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  }
+ ]
 }
