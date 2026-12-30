@@ -1,6 +1,6 @@
 {
- "version": "20261230140013",
- "updated_at": "2026-12-30T14:00:13+09:00",
+ "version": "20261230140512",
+ "updated_at": "2026-12-30T14:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -278,6 +278,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 533,
+   "platform": "coupang",
+   "category": "뷰티·위생",
+   "title": "퓨어그램 히알루론산 촉촉 보습",
+   "option": "",
+   "price": 5990,
+   "shipping": "무료배송 (로켓배송 상품 19,800원 이상 구매 시)",
+   "unit_price": "10ml당 499원",
+   "hearts": 4,
+   "pick": "퓨어그램 히알루론산 10,900원, 71% 할인 골드박스",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2026-12-31T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jS7WZ0Sb1M",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-30T14:05:12+09:00",
+   "image": "",
+   "checked_at": "2026-12-30T07:00:59+09:00",
+   "lowest_30d": false,
+   "discount": "71%",
+   "today_deal": false,
    "price_from": false
   }
  ]
