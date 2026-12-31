@@ -1,6 +1,6 @@
 {
- "version": "20261231090512",
- "updated_at": "2026-12-31T09:05:12+09:00",
+ "version": "20261231100013",
+ "updated_at": "2026-12-31T10:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -48,6 +48,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 547,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "셰프초이스 동그랑땡 2kg 1개",
+   "option": "2kg · 1개",
+   "price": 13900,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 695원",
+   "hearts": 4,
+   "pick": "동그랑땡 2kg 13,900원, 46% 할인 선착순특가에 평점 4.7, 리뷰 1,600개 넘음",
+   "deadline_text": "01/01 00:00 마감",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/dOQNF3c4",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-31T10:00:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-07-01/c531b0a1-b43a-4e3b-9457-853e56f55bab.png",
+   "checked_at": "2026-12-31T06:32:40+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
