@@ -1,6 +1,6 @@
 {
- "version": "20261231130512",
- "updated_at": "2026-12-31T13:05:12+09:00",
+ "version": "20261231140014",
+ "updated_at": "2026-12-31T14:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -255,6 +255,29 @@
    "lowest_30d": false,
    "discount": "58%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 554,
+   "platform": "toss",
+   "category": "MZ뷰티",
+   "title": "누벨린 디펜턴 토탈 솔루션 앰플 세럼 30ml 2개",
+   "option": "30ml · 2개",
+   "price": 13850,
+   "shipping": "무료배송",
+   "unit_price": "10ml당 약 231원",
+   "hearts": 4,
+   "pick": "앰플 세럼 30ml 2개 13,850원, 76% 할인 선착순특가",
+   "deadline_text": "01/01 00:00 마감",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/l9UzPKPi",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-31T14:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-12-15/b8f7c618-a63a-4946-a295-43b45261edd5.jpeg",
+   "checked_at": "2026-12-31T06:32:40+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
