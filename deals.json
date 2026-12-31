@@ -1,7 +1,31 @@
 {
- "version": "20261231000002",
- "updated_at": "2026-12-31T00:00:02+09:00",
+ "version": "20261231090013",
+ "updated_at": "2026-12-31T09:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 553,
+   "platform": "coupang",
+   "category": "육아",
+   "title": "리벤스 유아용 시그니처 블루 엠보싱 물티슈 캡형",
+   "option": "캡형",
+   "price": 12150,
+   "shipping": "로켓배송",
+   "unit_price": "1매당 17원",
+   "hearts": 4,
+   "pick": "리벤스 유아용 물티슈 10,950원, 골드박스 35% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jUJ6UW4Bzg",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-31T09:00:13+09:00",
+   "image": "https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/610673361514927-81cf383f-8b0c-4912-a8d3-b9b86473c95e.jpg",
+   "checked_at": "2026-12-31T06:32:40+09:00",
+   "lowest_30d": false,
+   "discount": "35%",
+   "today_deal": false,
+   "price_from": false
+  }
+ ]
 }
