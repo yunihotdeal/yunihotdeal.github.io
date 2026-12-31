@@ -1,6 +1,6 @@
 {
- "version": "20261231190017",
- "updated_at": "2026-12-31T19:00:17+09:00",
+ "version": "20261231190513",
+ "updated_at": "2026-12-31T19:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -508,6 +508,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 566,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "제주 가정용 못난이 콜라비 10kg",
+   "option": "10kg · 1박스",
+   "price": 9900,
+   "shipping": "무료배송",
+   "unit_price": "1kg당 약 990원",
+   "hearts": 5,
+   "pick": "제주 못난이 콜라비 10kg이 9,900원이에요. 정가 36,900원에서 73% 내린 오늘까지 기간 특가이고 30일 최저가예요.",
+   "deadline_text": "오늘 23:59 마감",
+   "expires_at": "2026-12-31T23:59:59+09:00",
+   "link": "https://toss.shopping/_m/DwYvqQfy",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-31T19:05:11+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-12-19/8122eefc-0af4-4e2e-a652-d6edc7ef4c6c.png",
+   "checked_at": "2026-12-31T09:15:41+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
