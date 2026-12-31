@@ -1,6 +1,6 @@
 {
- "version": "20261231090013",
- "updated_at": "2026-12-31T09:00:13+09:00",
+ "version": "20261231090512",
+ "updated_at": "2026-12-31T09:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -24,6 +24,29 @@
    "checked_at": "2026-12-31T06:32:40+09:00",
    "lowest_30d": false,
    "discount": "35%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 556,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "갓밀크 멸균우유 1.5% 저지방 1L 6개",
+   "option": "1L · 6개",
+   "price": 17800,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 2,967원",
+   "hearts": 5,
+   "pick": "토스 최저가보장 멸균우유 1L 6개 17,800원, 개당 약 2,970원이고 정가보다 29% 쌉니다",
+   "deadline_text": "01/01 00:00 마감",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/FaMuXyJl",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-31T09:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-09-28/674bb4d1-cce9-4314-972e-cd9c99b8731f.jpeg",
+   "checked_at": "2026-12-31T06:54:09+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
