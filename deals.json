@@ -1,6 +1,6 @@
 {
- "version": "20261231160512",
- "updated_at": "2026-12-31T16:05:12+09:00",
+ "version": "20261231170012",
+ "updated_at": "2026-12-31T17:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -393,6 +393,29 @@
    "lowest_30d": false,
    "discount": "50%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 549,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "10kg급 대방어 필렛 손질 500g 초장 1세트",
+   "option": "500g · 초장 포함 1세트",
+   "price": 27090,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 5,418원",
+   "hearts": 4,
+   "pick": "대방어 필렛 500g 27,090원, 72% 할인 선착순특가에 30일 최저가",
+   "deadline_text": "01/01 00:00 마감",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/x0m87N0f",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-31T17:00:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-11-25/620d21bd-9095-4d6b-b3a2-418c01d3670e.png",
+   "checked_at": "2026-12-31T06:32:40+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
