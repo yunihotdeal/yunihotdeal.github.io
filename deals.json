@@ -1,6 +1,6 @@
 {
- "version": "20261231100013",
- "updated_at": "2026-12-31T10:00:13+09:00",
+ "version": "20261231100510",
+ "updated_at": "2026-12-31T10:05:10+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -71,6 +71,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 557,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "오코 오트 초콜릿바 초콜릿맛 280g 2개",
+   "option": "280g · 2개",
+   "price": 12900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 6,450원",
+   "hearts": 4,
+   "pick": "토스 최저가·최저가보장, 정가 44,000원에서 12,900원으로 70% 할인",
+   "deadline_text": "01/01 00:00 마감",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/FEF1NDZm",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-31T10:05:10+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-07-02/b3042767-c796-4b6f-9edb-912d3451cda6.jpeg",
+   "checked_at": "2026-12-31T06:54:09+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
