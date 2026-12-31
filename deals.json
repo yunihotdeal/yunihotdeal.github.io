@@ -1,6 +1,6 @@
 {
- "version": "20261231101012",
- "updated_at": "2026-12-31T10:10:12+09:00",
+ "version": "20261231110014",
+ "updated_at": "2026-12-31T11:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -115,6 +115,29 @@
    "image": "https://shopping.toss.im/live/temp/2026-08-02/525403ab-8992-453f-b7de-4ab39672100c.png",
    "checked_at": "2026-12-31T09:15:41+09:00",
    "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 548,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "팔도 도시락 컵라면 86g 12개",
+   "option": "86g · 12개",
+   "price": 10790,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 899원",
+   "hearts": 5,
+   "pick": "도시락 컵라면 12개 10,790원, 최저가보장에 평점 4.8",
+   "deadline_text": "01/01 00:00 마감",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/9lBADuPd",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-31T11:00:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/ZDY4MWFk/TFd5TWJMR1RNbHRPVzhtWGpTd3c1RERoVGx2UEU5dTJPVTgwN09UODNqTT0.png",
+   "checked_at": "2026-12-31T06:32:40+09:00",
+   "lowest_30d": false,
    "discount": "",
    "today_deal": false,
    "price_from": false
