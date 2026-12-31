@@ -1,6 +1,6 @@
 {
- "version": "20261231130012",
- "updated_at": "2026-12-31T13:00:12+09:00",
+ "version": "20261231130512",
+ "updated_at": "2026-12-31T13:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -231,6 +231,29 @@
    "checked_at": "2026-12-31T06:32:40+09:00",
    "lowest_30d": false,
    "discount": "43%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 560,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "피지 모락셀라 실내건조 냄새제거 세탁세제",
+   "option": "",
+   "price": 12850,
+   "shipping": "로켓배송",
+   "unit_price": "100ml당 757원",
+   "hearts": 5,
+   "pick": "쿠팡 골드박스, 세탁세제 58% 할인 12,850원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jULJEN439U",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-31T13:05:12+09:00",
+   "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/04/07/11/0/7fb0e825-fcba-4725-b9e1-56d1ae6cb2d2.jpg",
+   "checked_at": "2026-12-31T06:54:09+09:00",
+   "lowest_30d": false,
+   "discount": "58%",
    "today_deal": false,
    "price_from": false
   }
