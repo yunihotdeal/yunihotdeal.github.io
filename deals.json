@@ -1,6 +1,6 @@
 {
- "version": "20261231120512",
- "updated_at": "2026-12-31T12:05:12+09:00",
+ "version": "20261231130012",
+ "updated_at": "2026-12-31T13:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -208,6 +208,29 @@
    "checked_at": "2026-12-31T06:54:09+09:00",
    "lowest_30d": true,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 555,
+   "platform": "coupang",
+   "category": "뷰티·위생",
+   "title": "[비건뷰티] 라온느 블랙 아르간 헤어오일 100ml 2개",
+   "option": "100ml · 2개",
+   "price": 11300,
+   "shipping": "무료배송",
+   "unit_price": "10ml당 약 565원",
+   "hearts": 3,
+   "pick": "아르간 헤어오일 2개 11,300원, 골드박스 43% 할인",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jUKtrtvJQG",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2026-12-31T13:00:12+09:00",
+   "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/428343691125093-478f9117-6ad2-4fb0-9497-566459127bc1.jpg",
+   "checked_at": "2026-12-31T06:32:40+09:00",
+   "lowest_30d": false,
+   "discount": "43%",
    "today_deal": false,
    "price_from": false
   }
