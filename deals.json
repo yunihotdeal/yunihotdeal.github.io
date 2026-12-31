@@ -1,6 +1,6 @@
 {
- "version": "20261231200015",
- "updated_at": "2026-12-31T20:00:15+09:00",
+ "version": "20261231200511",
+ "updated_at": "2026-12-31T20:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -553,6 +553,29 @@
    "checked_at": "2026-12-31T06:32:40+09:00",
    "lowest_30d": false,
    "discount": "37%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 567,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "알참참 무항생제 초란 소·중란 랜덤 30구",
+   "option": "30구 · 1개",
+   "price": 8990,
+   "shipping": "무료배송",
+   "unit_price": "1구당 약 300원",
+   "hearts": 5,
+   "pick": "무항생제 초란 30구가 8,990원이에요. 정가 17,900원의 약 50% 할인이고 리뷰가 362개예요.",
+   "deadline_text": "01/01 00:00 마감",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/1NSqbMuz",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-31T20:05:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MmQ0M2Zh/WWVGbDg1NFluelR0N1B0NWRsdHM3VXVXbnM5em01TVRqR1Ruemp4NVBIaz0.png",
+   "checked_at": "2026-12-31T09:15:41+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
