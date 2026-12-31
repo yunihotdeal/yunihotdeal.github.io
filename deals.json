@@ -1,6 +1,6 @@
 {
- "version": "20261231110014",
- "updated_at": "2026-12-31T11:00:14+09:00",
+ "version": "20261231110513",
+ "updated_at": "2026-12-31T11:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -138,6 +138,29 @@
    "image": "https://shopping.toss.im/live/taca/ai/ZDY4MWFk/TFd5TWJMR1RNbHRPVzhtWGpTd3c1RERoVGx2UEU5dTJPVTgwN09UODNqTT0.png",
    "checked_at": "2026-12-31T06:32:40+09:00",
    "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 558,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "국내산 쥬스용 못난이 당근 10kg",
+   "option": "10kg · 1개",
+   "price": 12300,
+   "shipping": "무료배송",
+   "unit_price": "1kg당 약 1,230원",
+   "hearts": 4,
+   "pick": "토스 30일 최저가, 못난이 당근 10kg 12,300원(정가 30,000원)이라 kg당 1,230원",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-01T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/LhRxwzeo",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2026-12-31T11:05:12+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MGRjMjYw/SEhteXJMRGxDYkhvR2JKUGhyUXlLaWhWVGNuczE5NDJDd09odzE5SHArND0.png",
+   "checked_at": "2026-12-31T06:54:09+09:00",
+   "lowest_30d": true,
    "discount": "",
    "today_deal": false,
    "price_from": false
