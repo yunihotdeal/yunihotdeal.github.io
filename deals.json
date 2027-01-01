@@ -1,6 +1,6 @@
 {
- "version": "20270101170511",
- "updated_at": "2027-01-01T17:05:11+09:00",
+ "version": "20270101180013",
+ "updated_at": "2027-01-01T18:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -437,6 +437,29 @@
    "image": "https://shopping.toss.im/live/taca/ai/NTJiOWQ4/RG5EN0RCNHg0SnRzVXordzJQZ2tON0Q3MzJLZ1l5N3pyOEdvUmxVRFZjZz0.png",
    "checked_at": "2027-01-01T06:30:17+09:00",
    "lowest_30d": false,
+   "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 582,
+   "platform": "toss",
+   "category": "MZ뷰티",
+   "title": "매스티나 매스틱 6 아워스 앰플 15ml 1+1",
+   "option": "15ml · 1+1 총 2개",
+   "price": 18810,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 9,405원",
+   "hearts": 4,
+   "pick": "30일 최저가, 앰플 1+1 18,810원(정가 58,000원), 리뷰 600개",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-02T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/LC7AMZZ9",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-01T18:00:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/NzY0YmFm/QUxadS96TzJPWUJiU2JGTDhPYkUvd2N2T3dCK2lGL2UwZit3SXlaZ0RhMXI.png",
+   "checked_at": "2027-01-01T06:30:17+09:00",
+   "lowest_30d": true,
    "discount": "",
    "today_deal": false,
    "price_from": false
