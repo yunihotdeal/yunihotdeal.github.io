@@ -1,6 +1,6 @@
 {
- "version": "20270101120012",
- "updated_at": "2027-01-01T12:00:12+09:00",
+ "version": "20270101120512",
+ "updated_at": "2027-01-01T12:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -185,6 +185,29 @@
    "checked_at": "2027-01-01T06:30:17+09:00",
    "lowest_30d": false,
    "discount": "69%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 585,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "바디랩 검은약콩 순수두유 99.9 185ml 20개",
+   "option": "185ml · 20개",
+   "price": 16630,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 832원",
+   "hearts": 3,
+   "pick": "30일 최저가, 검은콩 두유 20개 16,630원, 평점 4.7",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-02T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/nbdqcKZe",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-01T12:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-05-20/d7b73fad-6bf5-4dd9-876a-1c91d5420f96.jpeg",
+   "checked_at": "2027-01-01T06:30:17+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
