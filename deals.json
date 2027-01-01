@@ -1,6 +1,6 @@
 {
- "version": "20270101090013",
- "updated_at": "2027-01-01T09:00:13+09:00",
+ "version": "20270101090511",
+ "updated_at": "2027-01-01T09:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -25,6 +25,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 581,
+   "platform": "toss",
+   "category": "뷰티·위생",
+   "title": "위니즈 질레트 호환 5중 면도날 24개 + 면도기",
+   "option": "면도날 24개 + 면도기 1개",
+   "price": 29493,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "30일 최저가, 호환 면도날 24개+면도기 29,493원, 리뷰 850개",
+   "deadline_text": "01/02 00:00 마감",
+   "expires_at": "2027-01-02T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/3Emvzzl9",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-01T09:05:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/YTlhMjdi/QU9jeDVqTE9jQzFtSFdaU3g3RkcySm40SEZpWmp6eURSc2ZoVTR0NCthbDA.png",
+   "checked_at": "2027-01-01T06:30:17+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
