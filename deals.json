@@ -1,6 +1,6 @@
 {
- "version": "20270101160014",
- "updated_at": "2027-01-01T16:00:14+09:00",
+ "version": "20270101160512",
+ "updated_at": "2027-01-01T16:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -369,6 +369,29 @@
    "checked_at": "2027-01-01T06:30:17+09:00",
    "lowest_30d": false,
    "discount": "76%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 579,
+   "platform": "toss",
+   "category": "주방·세탁",
+   "title": "심플 화이트 보관함 20개",
+   "option": "20개",
+   "price": 11454,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 573원",
+   "hearts": 4,
+   "pick": "30일 최저가, 보관함 20개 11,454원(77%↓), 리뷰 1,900개",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-02T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/n5PJfHQ6",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-01T16:05:12+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/ODYzMzc3/WTlaQTlZT2ZORnRZYS9QaXNFRHgzY0tOQXdsbmNqd2tIV1hBbWcyV0t6MD0.png",
+   "checked_at": "2027-01-01T06:30:17+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
