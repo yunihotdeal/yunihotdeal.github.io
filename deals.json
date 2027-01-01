@@ -1,6 +1,6 @@
 {
- "version": "20270101100512",
- "updated_at": "2027-01-01T10:05:12+09:00",
+ "version": "20270101110012",
+ "updated_at": "2027-01-01T11:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -117,6 +117,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 584,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "나래식품 국내산 파래 김무침 300g",
+   "option": "300g · 1개",
+   "price": 12800,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 4,267원",
+   "hearts": 3,
+   "pick": "30일 최저가, 파래김무침 300g 12,800원(정가 45,800원), 리뷰 240개",
+   "deadline_text": "01/02 00:00 마감",
+   "expires_at": "2027-01-02T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/JDJ0ZiKd",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-01T11:00:12+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/MjViNDky/QU50cyt6UTZXWmhrYTB0ekJhMUpQa2E5aXlmQTBiTFpEaytteGpxbzlJaU8.png",
+   "checked_at": "2027-01-01T06:30:17+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
