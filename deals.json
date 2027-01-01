@@ -1,7 +1,31 @@
 {
- "version": "20270101000002",
- "updated_at": "2027-01-01T00:00:02+09:00",
+ "version": "20270101090013",
+ "updated_at": "2027-01-01T09:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 571,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "한울 정성가득 비빔밥용 나물세트 125g 10개",
+   "option": "125g · 10개",
+   "price": 24900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 2,490원",
+   "hearts": 5,
+   "pick": "선착순특가·최저가보장, 리뷰 4,700개, 비빔밥 나물 10개 24,900원(44%↓)",
+   "deadline_text": "01/02 00:00 마감",
+   "expires_at": "2027-01-02T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/9azAgWOA",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-01T09:00:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/NDhjNDZl/UnRqd2NwOXIwNE5wTmo3ZXBQYk5pUnJENDNabVdEdUo4YXl5bkY2RlRYQT0.png",
+   "checked_at": "2027-01-01T06:30:17+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
+  }
+ ]
 }
