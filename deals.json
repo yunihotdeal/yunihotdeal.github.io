@@ -1,6 +1,6 @@
 {
- "version": "20270101110012",
- "updated_at": "2027-01-01T11:00:12+09:00",
+ "version": "20270101110511",
+ "updated_at": "2027-01-01T11:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -140,6 +140,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 575,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "서해 낙지 1kg 3팩",
+   "option": "1kg · 3팩",
+   "price": 27380,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 4,
+   "pick": "선착순특가 61%↓, 낙지 1kg 3팩 27,380원, 리뷰 929개",
+   "deadline_text": "01/02 00:00 마감",
+   "expires_at": "2027-01-02T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/P4qwkM7",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-01T11:05:10+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-12-28/47eec759-b700-41be-8160-fa6938979b2a.jpeg",
+   "checked_at": "2027-01-01T06:30:17+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
