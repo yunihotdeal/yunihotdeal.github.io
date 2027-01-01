@@ -1,6 +1,6 @@
 {
- "version": "20270101091011",
- "updated_at": "2027-01-01T09:10:11+09:00",
+ "version": "20270101100012",
+ "updated_at": "2027-01-01T10:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -70,6 +70,29 @@
    "checked_at": "2027-01-01T06:46:23+09:00",
    "lowest_30d": false,
    "discount": "65%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 578,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "5단 수압조절 온오프 샤워기헤드 블랙 2개",
+   "option": "블랙 · 2개",
+   "price": 8145,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 4,073원",
+   "hearts": 4,
+   "pick": "최저가보장, 샤워기헤드 2개 8,145원, 리뷰 960개",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-02T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/vY9c0gB5",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-01T10:00:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MjgyY2Yy/Y3ltU0NSTUpBU2pCK2tiYUJSOW9MZG1KajRDbnBoL09ZTzhnbHg1MjMrcz0.png",
+   "checked_at": "2027-01-01T06:30:17+09:00",
+   "lowest_30d": false,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
