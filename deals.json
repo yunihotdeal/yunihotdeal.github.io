@@ -1,6 +1,6 @@
 {
- "version": "20270101100012",
- "updated_at": "2027-01-01T10:00:12+09:00",
+ "version": "20270101100512",
+ "updated_at": "2027-01-01T10:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -94,6 +94,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 572,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "반할만떡 당면만두 420g 4개",
+   "option": "420g · 4개",
+   "price": 10700,
+   "shipping": "무료배송",
+   "unit_price": "",
+   "hearts": 5,
+   "pick": "선착순특가 37%↓, 리뷰 1.2만 개로 검증된 인기 만두",
+   "deadline_text": "01/02 00:00 마감",
+   "expires_at": "2027-01-02T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/XkyZVJrf",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-01T10:05:11+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-03-10/ea282bd6-b38e-44fe-9916-b3f864460b0b.jpeg",
+   "checked_at": "2027-01-01T06:30:17+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
