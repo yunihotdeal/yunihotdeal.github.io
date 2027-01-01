@@ -1,6 +1,6 @@
 {
- "version": "20270101160512",
- "updated_at": "2027-01-01T16:05:12+09:00",
+ "version": "20270101170012",
+ "updated_at": "2027-01-01T17:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -393,6 +393,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 574,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "배부른삼촌 구운란 대란 60구",
+   "option": "60구 · 1개",
+   "price": 15980,
+   "shipping": "무료배송",
+   "unit_price": "1구 약 266원",
+   "hearts": 4,
+   "pick": "선착순특가 42%↓, 구운란 60구 15,980원, 리뷰 1,900개",
+   "deadline_text": "01/02 00:00 마감",
+   "expires_at": "2027-01-02T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/l4iVmPjD",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-01T17:00:11+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/MDcwYWEw/QVBXL3pSdWM4OGpqQXRjaDIvTWN2aGpUeG5BNEE5SkxvYWxTeEMvWGVvNTA.png",
+   "checked_at": "2027-01-01T06:30:17+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
