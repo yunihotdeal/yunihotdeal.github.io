@@ -1,6 +1,6 @@
 {
- "version": "20270102150011",
- "updated_at": "2027-01-02T15:00:11+09:00",
+ "version": "20270102150513",
+ "updated_at": "2027-01-02T15:05:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -324,6 +324,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 614,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "목우촌 국내산 소고기 양지 세절 국거리용 300g",
+   "option": "300g · 냉장",
+   "price": 17700,
+   "shipping": "로켓프레시",
+   "unit_price": "100g당 5,900원",
+   "hearts": 3,
+   "pick": "골드박스, 국내산 소고기 양지 국거리 300g이 16,500원 (28% 할인)",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jX5FguLfr2",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2027-01-02T15:05:13+09:00",
+   "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/875099283479121-b1fad6b3-4214-44e2-95d3-21974ac60f8d.jpg",
+   "checked_at": "2027-01-02T06:58:28+09:00",
+   "lowest_30d": false,
+   "discount": "28%",
+   "today_deal": false,
    "price_from": false
   }
  ]
