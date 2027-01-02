@@ -1,6 +1,6 @@
 {
- "version": "20270102160014",
- "updated_at": "2027-01-02T16:00:14+09:00",
+ "version": "20270102160512",
+ "updated_at": "2027-01-02T16:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -369,6 +369,29 @@
    "checked_at": "2027-01-02T06:28:06+09:00",
    "lowest_30d": true,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 615,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "살맛나요 살아있는 상태 그대로 얼린 낙지 8미 (냉동)",
+   "option": "8미 · 냉동",
+   "price": 16800,
+   "shipping": "로켓프레시",
+   "unit_price": "",
+   "hearts": 3,
+   "pick": "골드박스, 냉동 낙지 8미가 11,900원 (33% 할인)",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jX5SBQUccS",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2027-01-02T16:05:12+09:00",
+   "image": "",
+   "checked_at": "2027-01-02T06:58:28+09:00",
+   "lowest_30d": false,
+   "discount": "33%",
    "today_deal": false,
    "price_from": false
   }
