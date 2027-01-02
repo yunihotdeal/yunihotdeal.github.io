@@ -1,7 +1,31 @@
 {
- "version": "20270102000035",
- "updated_at": "2027-01-02T00:00:35+09:00",
+ "version": "20270102090012",
+ "updated_at": "2027-01-02T09:00:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
- "items": []
+ "items": [
+  {
+   "id": 604,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "한돈 등갈비 1kg 1팩",
+   "option": "1kg · 1팩",
+   "price": 13900,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 1,390원",
+   "hearts": 4,
+   "pick": "한돈 등갈비 1kg 13,900원, 43% 할인 선착순특가",
+   "deadline_text": "01/03 00:00 마감",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/L3YEcC9z",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-02T09:00:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-10-15/35b174b5-80f5-4c0c-817e-91d6f016ab7e.png",
+   "checked_at": "2027-01-02T06:28:06+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
+   "price_from": false
+  }
+ ]
 }
