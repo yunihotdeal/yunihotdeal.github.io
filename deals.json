@@ -1,6 +1,6 @@
 {
- "version": "20270102190019",
- "updated_at": "2027-01-02T19:00:19+09:00",
+ "version": "20270102190512",
+ "updated_at": "2027-01-02T19:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -508,6 +508,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 618,
+   "platform": "coupang",
+   "category": "생활용품",
+   "title": "깨끗한나라 데일리 천연펄프 키친타월 8롤",
+   "option": "8롤 · 1개",
+   "price": 7490,
+   "shipping": "로켓배송 (내일도착)",
+   "unit_price": "1롤 약 936원 (7,490원÷8롤)",
+   "hearts": 4,
+   "pick": "키친타월 8롤이 6천 원대, 할인 28%에 골드박스 오늘만 특가",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jX7cnN4QrQ",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2027-01-02T19:05:12+09:00",
+   "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/a95d/7f701514bb4ded3eb0e7816dec9fb89f006b8352db0e53bcfcb1c56e6383.jpg",
+   "checked_at": "2027-01-02T07:07:05+09:00",
+   "lowest_30d": false,
+   "discount": "28%",
+   "today_deal": false,
    "price_from": false
   }
  ]
