@@ -1,6 +1,6 @@
 {
- "version": "20270102190512",
- "updated_at": "2027-01-02T19:05:12+09:00",
+ "version": "20270102200013",
+ "updated_at": "2027-01-02T20:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -531,6 +531,29 @@
    "lowest_30d": false,
    "discount": "28%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 598,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "이장네푸드 진한 들기름 350ml 2개",
+   "option": "350ml · 2개",
+   "price": 12360,
+   "shipping": "무료배송",
+   "unit_price": "10ml당 약 177원 (700ml 기준)",
+   "hearts": 5,
+   "pick": "들기름 350ml 2개 12,360원, 선착순특가에 리뷰 3,800개 이상",
+   "deadline_text": "01/03 00:00 마감",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/pNbHMISs",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-02T20:00:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-06-24/ef54efc4-27bf-4f38-875c-89f80631ed26.png",
+   "checked_at": "2027-01-02T06:28:06+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
