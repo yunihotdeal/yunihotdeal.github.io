@@ -1,6 +1,6 @@
 {
- "version": "20270102150513",
- "updated_at": "2027-01-02T15:05:13+09:00",
+ "version": "20270102160014",
+ "updated_at": "2027-01-02T16:00:14+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -346,6 +346,29 @@
    "checked_at": "2027-01-02T06:58:28+09:00",
    "lowest_30d": false,
    "discount": "28%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 608,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "살림백서 오브제 에어 프레쉬 고체탈취제 포레스트 에어 350g 3개",
+   "option": "포레스트 에어 350g · 3개",
+   "price": 22900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 7,633원 (3개 기준)",
+   "hearts": 3,
+   "pick": "고체탈취제 3개 22,900원, 정가의 절반 이하로 30일 최저가",
+   "deadline_text": "01/03 00:00 마감",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/bJilDTi",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-02T16:00:14+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-10-20/d67f41bf-2d14-4892-9d5a-27473cef3019.jpeg",
+   "checked_at": "2027-01-02T06:28:06+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
