@@ -1,6 +1,6 @@
 {
- "version": "20270102090511",
- "updated_at": "2027-01-02T09:05:11+09:00",
+ "version": "20270102091012",
+ "updated_at": "2027-01-02T09:10:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -47,6 +47,29 @@
    "checked_at": "2027-01-02T06:28:06+09:00",
    "lowest_30d": true,
    "discount": "",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 620,
+   "platform": "coupang",
+   "category": "주방·세탁",
+   "title": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용",
+   "option": "",
+   "price": 13600,
+   "shipping": "로켓배송",
+   "unit_price": "",
+   "hearts": 5,
+   "pick": "퍼실 드럼용 세탁세제 61% 할인, 골드박스 오늘만 특가, 자주 사는 생필품",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jYaiwvSzwy",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2027-01-02T09:10:12+09:00",
+   "image": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/03/04/18/7/b9ee3a28-e1aa-40dd-8364-a50beb2bb1f8.jpg",
+   "checked_at": "2027-01-02T07:46:35+09:00",
+   "lowest_30d": false,
+   "discount": "61%",
    "today_deal": false,
    "price_from": false
   }
