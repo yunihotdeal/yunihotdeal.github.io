@@ -1,6 +1,6 @@
 {
- "version": "20270102200013",
- "updated_at": "2027-01-02T20:00:13+09:00",
+ "version": "20270102200512",
+ "updated_at": "2027-01-02T20:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -554,6 +554,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 619,
+   "platform": "coupang",
+   "category": "식품·음료",
+   "title": "닛신 키츠네 우동 96g 12개 한 박스",
+   "option": "96g · 12개",
+   "price": 26350,
+   "shipping": "로켓직구",
+   "unit_price": "1개 약 2,196원 (26,350원÷12개)",
+   "hearts": 4,
+   "pick": "닛신 우동 12개입 29% 할인, 개당 1,900원대라 단위가 저렴",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jX7qQr27I4",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2027-01-02T20:05:11+09:00",
+   "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/bdca/a6f587397dfd0f2b2a35a4e627d17e887a30890f95c596ef4afce0b8ac1c.png",
+   "checked_at": "2027-01-02T07:07:05+09:00",
+   "lowest_30d": false,
+   "discount": "29%",
+   "today_deal": false,
    "price_from": false
   }
  ]
