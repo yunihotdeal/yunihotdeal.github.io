@@ -1,6 +1,6 @@
 {
- "version": "20270102130513",
- "updated_at": "2027-01-02T13:05:13+09:00",
+ "version": "20270102140015",
+ "updated_at": "2027-01-02T14:00:15+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -255,6 +255,29 @@
    "lowest_30d": false,
    "discount": "49%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 603,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "맛춤상회 토시살 200g 2팩 + 안창살 200g 3팩",
+   "option": "토시살 200g 2팩 · 안창살 200g 3팩",
+   "price": 25900,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 2,590원 (1kg 기준)",
+   "hearts": 4,
+   "pick": "토시살과 안창살 구성 25,900원, 48% 할인 선착순특가에 리뷰 6천 개 이상",
+   "deadline_text": "01/03 00:00 마감",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/rubsrqSx",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-02T14:00:14+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/ZmZkMWNm/SCtsYVZ0YW5SNGw1bXRBMk9kWUtRN1N4UEttcWRrbFNpOUt3ZE5QeFJocz0.png",
+   "checked_at": "2027-01-02T06:28:06+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
