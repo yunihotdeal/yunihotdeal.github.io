@@ -1,6 +1,6 @@
 {
- "version": "20270102090012",
- "updated_at": "2027-01-02T09:00:12+09:00",
+ "version": "20270102090511",
+ "updated_at": "2027-01-02T09:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -25,6 +25,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 607,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "습기타파 제습제 일랑일랑 향 300g 12개",
+   "option": "300g · 12개",
+   "price": 25900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 2,158원 (12개 기준)",
+   "hearts": 3,
+   "pick": "제습제 12개 25,900원, 정가 114,900원에서 30일 최저가",
+   "deadline_text": "01/03 00:00 마감",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/ljTzdbSC",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-02T09:05:11+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-07-22/38486315-42fb-4b56-80ca-cb7225df4e6e.jpeg",
+   "checked_at": "2027-01-02T06:28:06+09:00",
+   "lowest_30d": true,
+   "discount": "",
+   "today_deal": false,
    "price_from": false
   }
  ]
