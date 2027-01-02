@@ -1,6 +1,6 @@
 {
- "version": "20270102091012",
- "updated_at": "2027-01-02T09:10:12+09:00",
+ "version": "20270102100013",
+ "updated_at": "2027-01-02T10:00:13+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -70,6 +70,29 @@
    "checked_at": "2027-01-02T07:46:35+09:00",
    "lowest_30d": false,
    "discount": "61%",
+   "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 605,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "나래식품 여수 국내산 지리멸치조림 300g",
+   "option": "300g · 1개",
+   "price": 15800,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 5,267원",
+   "hearts": 3,
+   "pick": "여수 지리멸치조림 300g 15,800원, 정가 49,800원에서 30일 최저가",
+   "deadline_text": "01/03 00:00 마감",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/pUkPn3pA",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-02T10:00:13+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/v2/YzFmNTk5/QUxCYnpTVkxwS3MyYUZ2a2RucHRQWTRVazlOMlFST2Rqc2kyWmZycmhES0g.png",
+   "checked_at": "2027-01-02T06:28:06+09:00",
+   "lowest_30d": true,
+   "discount": "",
    "today_deal": false,
    "price_from": false
   }
