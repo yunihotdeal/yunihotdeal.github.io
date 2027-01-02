@@ -1,6 +1,6 @@
 {
- "version": "20270102100013",
- "updated_at": "2027-01-02T10:00:13+09:00",
+ "version": "20270102100512",
+ "updated_at": "2027-01-02T10:05:12+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -94,6 +94,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 597,
+   "platform": "toss",
+   "category": "생활용품",
+   "title": "수뜰리에 퍼퓸 고체 탈취제 밤쉘향 310g 2개",
+   "option": "밤쉘향 310g · 2개",
+   "price": 8900,
+   "shipping": "무료배송",
+   "unit_price": "1개 약 4,450원",
+   "hearts": 5,
+   "pick": "고체 탈취제 2개 8,900원, 59% 할인 선착순특가에 리뷰 2.7만 개",
+   "deadline_text": "01/03 00:00 마감",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/jNY5zhDr",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-02T10:05:12+09:00",
+   "image": "https://shopping.toss.im/live/temp/2026-11-30/6919a14f-e1fa-4202-bc7d-63d2cbf518a7.png",
+   "checked_at": "2027-01-02T06:28:06+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
