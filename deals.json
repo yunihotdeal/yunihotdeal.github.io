@@ -1,6 +1,6 @@
 {
- "version": "20270102140511",
- "updated_at": "2027-01-02T14:05:11+09:00",
+ "version": "20270102150011",
+ "updated_at": "2027-01-02T15:00:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -301,6 +301,29 @@
    "lowest_30d": false,
    "discount": "56%",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 599,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "목우촌 주부9단 프랑크 소시지 500g 5개",
+   "option": "500g · 5개 (2.5kg)",
+   "price": 19700,
+   "shipping": "무료배송",
+   "unit_price": "10g당 약 79원 (2.5kg 기준)",
+   "hearts": 5,
+   "pick": "프랑크 소시지 2.5kg 19,700원, 56% 할인 선착순특가에 평점 4.8",
+   "deadline_text": "01/03 00:00 마감",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/ZpMKlR9u",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-02T15:00:10+09:00",
+   "image": "https://shopping.toss.im/live/temp/2025-08-27/9649e8fe-d02e-41bf-a1b6-731c2c8becbd.jpeg",
+   "checked_at": "2027-01-02T06:28:06+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
