@@ -1,6 +1,6 @@
 {
- "version": "20270102140015",
- "updated_at": "2027-01-02T14:00:15+09:00",
+ "version": "20270102140511",
+ "updated_at": "2027-01-02T14:05:11+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -278,6 +278,29 @@
    "lowest_30d": false,
    "discount": "",
    "today_deal": true,
+   "price_from": false
+  },
+  {
+   "id": 613,
+   "platform": "coupang",
+   "category": "뷰티·위생",
+   "title": "케라시스 케라마이드 극손상 헤어트리트먼트 1L",
+   "option": "1L · 1개",
+   "price": 9500,
+   "shipping": "로켓배송",
+   "unit_price": "10ml당 95원",
+   "hearts": 4,
+   "pick": "골드박스, 케라시스 트리트먼트 1L가 6,460원 (56% 할인)",
+   "deadline_text": "마감 시각 미공개 · 오늘 자정까지 게시",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://link.coupang.com/a/jX5sMqBUhU",
+   "disclosure": "이 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+   "sent_at": "2027-01-02T14:05:11+09:00",
+   "image": "",
+   "checked_at": "2027-01-02T06:58:28+09:00",
+   "lowest_30d": false,
+   "discount": "56%",
+   "today_deal": false,
    "price_from": false
   }
  ]
