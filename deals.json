@@ -1,6 +1,6 @@
 {
- "version": "20270102180513",
- "updated_at": "2027-01-02T18:05:13+09:00",
+ "version": "20270102190019",
+ "updated_at": "2027-01-02T19:00:19+09:00",
  "kakao_url": "https://open.kakao.com/o/gbnO9a0i",
  "request_url": "https://script.google.com/macros/s/AKfycbyuWkLijOMJmfSj5Kbh-qhT5Q07rhYfW3PsDG80UDUPvqw1cnHdY7oapda5XTJpFXCm4A/exec",
  "items": [
@@ -485,6 +485,29 @@
    "lowest_30d": true,
    "discount": "",
    "today_deal": false,
+   "price_from": false
+  },
+  {
+   "id": 601,
+   "platform": "toss",
+   "category": "식품·음료",
+   "title": "푸드앳홈 냉동 생선까스 1kg 2팩",
+   "option": "1kg · 2팩 (2kg)",
+   "price": 12070,
+   "shipping": "무료배송",
+   "unit_price": "100g당 약 604원 (2kg 기준)",
+   "hearts": 4,
+   "pick": "냉동 생선까스 2kg 12,070원, 55% 할인 선착순특가",
+   "deadline_text": "01/03 00:00 마감",
+   "expires_at": "2027-01-03T00:00:00+09:00",
+   "link": "https://toss.shopping/_m/vN2F0ynv",
+   "disclosure": "토스쇼핑 제휴를 통해 수수료를 받습니다.",
+   "sent_at": "2027-01-02T19:00:18+09:00",
+   "image": "https://shopping.toss.im/live/taca/ai/ZGY5NzQ2/SWt1Yzk5WXNWWk9Wczc4SjhVbEZwaTVrNmNrMVJvRk95ZGxpM1NQV0p0az0.png",
+   "checked_at": "2027-01-02T06:28:06+09:00",
+   "lowest_30d": false,
+   "discount": "",
+   "today_deal": true,
    "price_from": false
   }
  ]
